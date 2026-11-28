@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FECAP • Plataforma de Apoio ao Estudo — Mini-Projeto PBL</title>
+<style>
+:root {
+  --fecap-escuro: #023327;
+  --fecap-verde: #00E387;
+  --bg: #011a14;
+  --panel: #022a21;
+  --zone: #033328;
+  --ink: #e6f2ee;
+  --muted: #9fbdb3;
+  --line: #0f4a3c;
+  --line-strong: #3f7d6c;
+  --accent: #00E387;
+  --accent-ink: #022b21;
+  --accent-tint: #07473a;
+  --gold: #f2c14e;
+  --warn: #ff8f85;
+  --code-bg: #01120e;
+  --font-display: "Bahnschrift", "Segoe UI Semibold", system-ui, sans-serif;
+  --font-body: "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-mono: "Cascadia Code", Consolas, monospace;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: var(--bg); color: var(--ink); font-family: var(--font-body); line-height: 1.6; padding-bottom: 60px; }
+
+header.top {
+  background: var(--fecap-escuro);
+  border-bottom: 4px solid var(--fecap-verde);
+  padding: 1rem 1.5rem;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.4);
+}
+
+.top-in {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-badge {
+  background: var(--fecap-verde);
+  color: var(--fecap-escuro);
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.15rem;
+  padding: 4px 10px;
+  border-radius: 6px;
+  letter-spacing: 0.05em;
+}
+
+.brand-text h1 {
+  font-family: var(--font-display);
+  font-size: 1.18rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.brand-text small {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.backend-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(0,0,0,0.25);
+  border: 1px solid var(--line);
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+}
+
+.status-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #ff5f56;
+}
+.status-dot.online { background: var(--accent); box-shadow: 0 0 8px var(--accent); }
+.status-dot.fallback { background: var(--gold); box-shadow: 0 0 8px var(--gold); }
+
+.container {
+  max-width: 1200px;
+  margin: 1.5rem auto 0;
+  padding: 0 1rem;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 900px) {
+  .container { grid-template-columns: 360px 1fr; }
+}
+
+.card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 1.3rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+}
+
+.card-title {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 0.9rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.perfil-box {
+  background: var(--zone);
+  border: 1px solid var(--line-strong);
+  border-radius: 10px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.perfil-nome { font-weight: 700; font-size: 1.05rem; }
+.perfil-ra { font-size: 0.85rem; color: var(--muted); font-family: var(--font-mono); }
+.perfil-xp {
+  display: inline-block;
+  background: var(--accent-tint);
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 0.9rem;
+  padding: 2px 10px;
+  border-radius: 999px;
+  margin-top: 6px;
+}
+
+.progress-wrap { margin: 1rem 0; }
+.progress-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.88rem;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+.progress-bar {
+  width: 100%;
+  height: 14px;
+  background: var(--zone);
+  border-radius: 999px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+}
+.progress-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #028753, var(--accent));
+  transition: width 0.4s ease;
+}
+
+.form-group { margin-bottom: 1rem; }
+.form-group label {
+  display: block;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 5px;
+}
+
+select, input[type="text"], input[type="number"] {
+  width: 100%;
+  background: var(--zone);
+  border: 1px solid var(--line-strong);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 0.94rem;
+  padding: 9px 12px;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+select:focus, input:focus { border-color: var(--accent); }
+
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+
+.btn {
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.95rem;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  cursor: pointer;
+  transition: transform 0.1s, opacity 0.2s;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+}
+.btn:hover { opacity: 0.92; }
+.btn:active { transform: scale(0.98); }
+
+.btn-sec {
+  background: transparent;
+  color: var(--ink);
+  border: 1px solid var(--line-strong);
+}
+.btn-sec:hover { border-color: var(--accent); color: var(--accent); }
+
+.historico-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 400px;
+  overflow-y: auto;
+  margin-top: 1rem;
+}
+
+.sessao-card {
+  background: var(--zone);
+  border-left: 4px solid var(--accent);
+  border-radius: 6px;
+  padding: 10px 14px;
+  font-size: 0.9rem;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.sessao-card.Pomodoro { border-left-color: var(--accent); }
+.sessao-card.Exercicios { border-left-color: var(--gold); }
+.sessao-card.Leitura { border-left-color: #64b5f6; }
+
+.sessao-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.sessao-badge {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: rgba(255,255,255,0.08);
+}
+.sessao-xp {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.toast {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: var(--zone);
+  color: var(--ink);
+  border: 1px solid var(--accent);
+  border-left: 6px solid var(--accent);
+  border-radius: 8px;
+  padding: 12px 18px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.5);
+  font-size: 0.9rem;
+  z-index: 1000;
+  max-width: 400px;
+  animation: slideUp 0.3s ease-out;
+}
+@keyframes slideUp { from { transform: translateY(20px); opacity: 0; } to { transform: none; opacity: 1; } }
+
+.tab-nav {
+  display: flex;
+  gap: 6px;
+  background: var(--zone);
+  padding: 4px;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+.tab-btn {
+  flex: 1;
+  background: transparent;
+  color: var(--muted);
+  border: none;
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.tab-btn.active {
+  background: var(--panel);
+  color: var(--accent);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="top-in">
+    <div class="brand">
+      <div class="logo-badge">FECAP</div>
+      <div class="brand-text">
+        <h1>Plataforma de Apoio ao Estudo • Mini-Projeto PBL</h1>
+        <small>Programação Orientada a Objetos • C# & JavaScript</small>
+      </div>
+    </div>
+    <div class="backend-status">
+      <span class="status-dot" id="status-dot"></span>
+      <span id="status-text">Verificando Backend...</span>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <!-- COLUNA LATERAL: PERFIS, META E NOTIFICAÇÃO -->
+  <aside>
+    <!-- Perfil Discente (Missão 3) -->
+    <div class="card" style="margin-bottom: 1.5rem;">
+      <div class="card-title">Discente</div>
+      <div class="perfil-box">
+        <div class="perfil-nome" id="disc-nome">Lucas Silva</div>
+        <div class="perfil-ra" id="disc-ra">RA: RA-2026101</div>
+        <div class="perfil-xp" id="disc-xp">⚡ 0 XP Acumulados</div>
+      </div>
+
+      <!-- Meta Semanal (Missão 2) -->
+      <div class="card-title" style="margin-top: 1rem;">Meta Semanal</div>
+      <div class="progress-wrap">
+        <div class="progress-label">
+          <span id="meta-tempo">0 / 180 min</span>
+          <span id="meta-pct" style="font-weight:700; color:var(--accent);">0.0%</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" id="meta-progress"></div>
+        </div>
+      </div>
+      <div id="meta-status-msg" style="font-size:0.82rem; color:var(--muted); margin-bottom: 1rem;"></div>
+
+      <div style="display:flex; gap:8px;">
+        <input type="number" id="input-nova-meta" placeholder="Nova Meta (min)" value="180" min="30" max="3000" style="width: 140px;" />
+        <button class="btn btn-sec" onclick="redefinirMetaUsuario()">Ajustar Meta</button>
+      </div>
+    </div>
+
+    <!-- Responsável & Notificações (Missão 6 & 8) -->
+    <div class="card">
+      <div class="card-title">Responsável Legal</div>
+      <p style="font-size:0.9rem; margin-bottom: 6px;"><b id="resp-nome">Carlos Silva</b> (Pai)</p>
+      <p style="font-size:0.82rem; color:var(--muted); font-family:var(--font-mono); margin-bottom: 12px;" id="resp-email">carlos@email.com</p>
+
+      <div class="form-group">
+        <label>Canal de Notificação (INotificador)</label>
+        <select id="select-canal">
+          <option value="email">E-mail (NotificadorEmail)</option>
+          <option value="whatsapp">WhatsApp (NotificadorWhatsApp)</option>
+        </select>
+      </div>
+
+      <button class="btn btn-sec" onclick="dispararAlertaResponsavel()">
+        🔔 Disparar Alerta ao Responsável
+      </button>
+    </div>
+  </aside>
+
+  <!-- COLUNA PRINCIPAL: NOVO ESTUDO, HISTÓRICO E BACKEND -->
+  <section>
+    <!-- Formulário de Nova Sessão (Missão 4, 5, 9, 10) -->
+    <div class="card" style="margin-bottom: 1.5rem;">
+      <div class="card-title">Registrar Sessão de Estudo</div>
+
+      <div class="tab-nav">
+        <button class="tab-btn active" id="tab-pomo" onclick="mudarModalidade('Pomodoro')">🍅 Pomodoro</button>
+        <button class="tab-btn" id="tab-exer" onclick="mudarModalidade('Exercicios')">📝 Exercícios</button>
+        <button class="tab-btn" id="tab-leit" onclick="mudarModalidade('Leitura')">📖 Leitura</button>
+      </div>
+
+      <div class="grid-2">
+        <div class="form-group">
+          <label>Disciplina</label>
+          <select id="select-disciplina">
+            <!-- Opções inseridas dinamicamente -->
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Duração (Minutos)</label>
+          <input type="number" id="input-duracao" value="25" min="5" max="480" />
+        </div>
+      </div>
+
+      <!-- Campos Dinâmicos por Modalidade -->
+      <div id="campos-pomodoro" class="form-group">
+        <label>Ciclos de Foco Concluídos</label>
+        <input type="number" id="input-ciclos" value="1" min="1" max="12" />
+        <small style="color:var(--muted); font-size:0.78rem;">Fórmula XP: (Minutos × 2) + (Ciclos × 15 XP)</small>
+      </div>
+
+      <div id="campos-exercicios" class="form-group" style="display:none;">
+        <div class="grid-2">
+          <div>
+            <label>Total de Questões</label>
+            <input type="number" id="input-total-questoes" value="10" min="1" />
+          </div>
+          <div>
+            <label>Acertos</label>
+            <input type="number" id="input-acertos" value="8" min="0" />
+          </div>
+        </div>
+        <small style="color:var(--muted); font-size:0.78rem;">Fórmula XP: Minutos + (Acertos × 10 XP)</small>
+      </div>
+
+      <div id="campos-leitura" class="form-group" style="display:none;">
+        <div class="grid-2">
+          <div>
+            <label>Páginas Lidas</label>
+            <input type="number" id="input-paginas" value="15" min="1" />
+          </div>
+          <div style="display:flex; align-items:center; gap:8px; margin-top:24px;">
+            <input type="checkbox" id="check-resumo" checked style="width:18px; height:18px; accent-color:var(--accent);" />
+            <label for="check-resumo" style="margin:0; cursor:pointer;">Fez Resumo Escrito (+25 XP)</label>
+          </div>
+        </div>
+        <small style="color:var(--muted); font-size:0.78rem;">Fórmula XP: Minutos + (Páginas × 3) + (Resumo ? 25 : 0)</small>
+      </div>
+
+      <div style="display:flex; gap:10px; margin-top:10px;">
+        <button class="btn" onclick="registrarEstudoPBL()">
+          ✓ Concluir e Registrar Estudo
+        </button>
+        <button class="btn btn-sec" style="width: auto; white-space: nowrap;" onclick="registrarEstudoRapido()">
+          ⚡ Registro Rápido (Sobrecarga)
+        </button>
+      </div>
+    </div>
+
+    <!-- Histórico e Integração com Backend C# (Missão 10) -->
+    <div class="card">
+      <div class="card-title">
+        <span>Histórico de Sessões</span>
+        <button class="btn btn-sec" style="font-size:0.78rem; padding:4px 10px; width:auto;" onclick="sincronizarComBackend()">
+          🔄 Sincronizar com Backend (MySQL)
+        </button>
+      </div>
+
+      <div class="historico-list" id="historico-container">
+        <!-- Itens inseridos dinamicamente -->
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="toast-area"></div>
+
+<script>
+// ============================================================================
+// MODELAGEM ORIENTADA A OBJETOS (DOMÍNIO COMPLETO EM JAVASCRIPT)
+// ============================================================================
+
+class Disciplina {
+  #codigo; #nome; #categoria; #cargaHorariaSemanalHoras;
+  constructor(codigo, nome, categoria, cargaHorariaSemanalHoras) {
+    this.#codigo = codigo;
+    this.#nome = nome;
+    this.#categoria = categoria || "Geral";
+    this.#cargaHorariaSemanalHoras = (cargaHorariaSemanalHoras && cargaHorariaSemanalHoras > 0) ? cargaHorariaSemanalHoras : 2;
+  }
+  getCodigo() { return this.#codigo; }
+  getNome() { return this.#nome; }
+  getCategoria() { return this.#categoria; }
+  getCargaHorariaSemanalHoras() { return this.#cargaHorariaSemanalHoras; }
+  calcularCargaEmMinutos() { return this.#cargaHorariaSemanalHoras * 60; }
+  exibirResumo() {
+    return `[${this.#codigo}] ${this.#nome} (${this.#categoria}) — ${this.#cargaHorariaSemanalHoras}h/semana (${this.calcularCargaEmMinutos()} min)`;
+  }
+}
+
+class MetaEstudo {
+  #metaMinutosSemana; #minutosCumpridos;
+  constructor(metaMinutosSemana) {
+    this.#minutosCumpridos = 0;
+    this.redefinirMeta(metaMinutosSemana);
+  }
+  getMetaMinutosSemana() { return this.#metaMinutosSemana; }
+  getMinutosCumpridos() { return this.#minutosCumpridos; }
+  registrarAvanco(minutos) {
+    if (typeof minutos !== 'number' || minutos <= 0 || minutos > 480) return false;
+    this.#minutosCumpridos += minutos;
+    return true;
+  }
+  redefinirMeta(novaMeta) {
+    let m = Number(novaMeta) || 30;
+    if (m < 30) m = 30;
+    if (m > 3000) m = 3000;
+    this.#metaMinutosSemana = m;
+  }
+  calcularPercentual() {
+    if (this.#metaMinutosSemana <= 0) return 100.0;
+    const pct = (this.#minutosCumpridos * 100.0) / this.#metaMinutosSemana;
+    return Math.min(100.0, Math.round(pct * 10) / 10);
+  }
+  estaCumprida() { return this.#minutosCumpridos >= this.#metaMinutosSemana; }
+}
+
+class Usuario {
+  #id; #nome; #email; #senha;
+  constructor(id, nome, email, senha) {
+    if (new.target === Usuario) throw new Error("Classe abstrata!");
+    this.#id = id; this.#nome = nome; this.#email = email; this.#senha = senha;
+  }
+  getId() { return this.#id; }
+  getNome() { return this.#nome; }
+  getEmail() { return this.#email; }
+  autenticar(senha) { return this.#senha === senha; }
+  obterTipoPerfil() { throw new Error("Abstrato"); }
+  gerarPainelResumo() { throw new Error("Abstrato"); }
+}
+
+class Discente extends Usuario {
+  #ra; #xpTotal; #historico;
+  constructor(id, nome, email, senha, ra) {
+    super(id, nome, email, senha);
+    this.#ra = ra; this.#xpTotal = 0; this.#historico = [];
+  }
+  getRa() { return this.#ra; }
+  getXpTotal() { return this.#xpTotal; }
+  getHistorico() { return [...this.#historico]; }
+  adicionarXp(pts) { if (pts > 0) this.#xpTotal += pts; }
+  obterTipoPerfil() { return "Discente"; }
+  gerarPainelResumo() {
+    return `[Discente] ${this.getNome()} | RA: ${this.#ra} | Nível XP: ${this.#xpTotal} pts`;
+  }
+  registrarEstudo(arg1, arg2) {
+    if (arg1 instanceof SessaoEstudo) {
+      this.#historico.unshift(arg1);
+      this.adicionarXp(arg1.calcularXp());
+      return arg1;
+    }
+    if (arg1 instanceof Disciplina && typeof arg2 === 'number') {
+      const sessao = new SessaoPomodoro(arg1, arg2, Math.max(1, Math.floor(arg2 / 25)));
+      return this.registrarEstudo(sessao);
+    }
+  }
+}
+
+class SessaoEstudo {
+  #disciplina; #duracaoMinutos;
+  constructor(disciplina, duracaoMinutos) {
+    if (new.target === SessaoEstudo) throw new Error("Classe abstrata!");
+    this.#disciplina = disciplina; this.#duracaoMinutos = duracaoMinutos;
+  }
+  getDisciplina() { return this.#disciplina; }
+  getDuracaoMinutos() { return this.#duracaoMinutos; }
+  obterModalidade() { throw new Error("Abstrato"); }
+  calcularXp() { throw new Error("Abstrato"); }
+  gerarFeedback() {
+    return `${this.obterModalidade()} em ${this.#disciplina.getNome()} (${this.#duracaoMinutos} min) -> +${this.calcularXp()} XP`;
+  }
+}
+
+class SessaoPomodoro extends SessaoEstudo {
+  #ciclos;
+  constructor(disciplina, duracaoMinutos, ciclos) {
+    super(disciplina, duracaoMinutos);
+    this.#ciclos = ciclos || Math.max(1, Math.floor(duracaoMinutos / 25));
+  }
+  obterModalidade() { return "Pomodoro"; }
+  calcularXp() { return this.getDuracaoMinutos() * 2 + (this.#ciclos * 15); }
+  gerarFeedback() { return `${super.gerarFeedback()} [Ciclos Pomodoro: ${this.#ciclos}]`; }
+}
+
+class SessaoExercicios extends SessaoEstudo {
+  #total; #acertos;
+  constructor(disciplina, duracaoMinutos, total, acertos) {
+    super(disciplina, duracaoMinutos);
+    this.#total = total; this.#acertos = acertos;
+  }
+  obterModalidade() { return "Exercicios"; }
+  calcularXp() { return this.getDuracaoMinutos() + (this.#acertos * 10); }
+  gerarFeedback() {
+    const taxa = this.#total > 0 ? ((this.#acertos * 100.0) / this.#total).toFixed(1) : "0.0";
+    return `${super.gerarFeedback()} [Acertos: ${this.#acertos}/${this.#total} (${taxa}%)]`;
+  }
+}
+
+class SessaoLeitura extends SessaoEstudo {
+  #paginas; #resumo;
+  constructor(disciplina, duracaoMinutos, paginas, resumo) {
+    super(disciplina, duracaoMinutos);
+    this.#paginas = paginas; this.#resumo = !!resumo;
+  }
+  obterModalidade() { return "Leitura"; }
+  calcularXp() { return this.getDuracaoMinutos() + (this.#paginas * 3) + (this.#resumo ? 25 : 0); }
+  gerarFeedback() {
+    return `${super.gerarFeedback()} [Páginas: ${this.#paginas} | Resumo: ${this.#resumo ? 'Sim (+25 XP)' : 'Não'}]`;
+  }
+}
+
+// ============================================================================
+// CLIENTE BACKEND REST (MISSÃO 10)
+// ============================================================================
+class ClienteBackendEstudo {
+  constructor(baseUrl = "http://localhost:5080") { this.baseUrl = baseUrl; }
+  async obterStatus() {
+    const res = await fetch(`${this.baseUrl}/api/status`);
+    return await res.json();
+  }
+  async registrarSessao(dto) {
+    const res = await fetch(`${this.baseUrl}/api/sessoes`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(dto)
+    });
+    return await res.json();
+  }
+  async listarSessoes(discente) {
+    const res = await fetch(`${this.baseUrl}/api/sessoes?discente=${encodeURIComponent(discente)}`);
+    return await res.json();
+  }
+}
+
+// ============================================================================
+// INSTANCIAÇÃO DO ESTADO DA APLICAÇÃO
+// ============================================================================
+const disciplinas = [
+  new Disciplina("ADS201", "Programação Orientada a Objetos", "Computação", 4),
+  new Disciplina("ADS202", "Banco de Dados e Modelagem SQL", "Dados", 4),
+  new Disciplina("ADS203", "Projeto Interdisciplinar (PI)", "Prática", 6)
+];
+
+const discente = new Discente(3, "Lucas Silva", "lucas.silva@edu.fecap.br", "123", "RA-2026101");
+const meta = new MetaEstudo(180);
+const clienteApi = new ClienteBackendEstudo("http://localhost:5080");
+let modalidadeAtual = "Pomodoro";
+let backendOnline = false;
+
+// Inicialização da Tela
+window.addEventListener("DOMContentLoaded", async () => {
+  povoarSelectDisciplinas();
+  atualizarInterface();
+  await testarConexaoBackend();
+});
+
+function povoarSelectDisciplinas() {
+  const sel = document.getElementById("select-disciplina");
+  sel.innerHTML = disciplinas.map((d, idx) => `<option value="${idx}">${d.getNome()} (${d.getCategoria()})</option>`).join("");
+}
+
+function mudarModalidade(mod) {
+  modalidadeAtual = mod;
+  document.getElementById("tab-pomo").classList.toggle("active", mod === "Pomodoro");
+  document.getElementById("tab-exer").classList.toggle("active", mod === "Exercicios");
+  document.getElementById("tab-leit").classList.toggle("active", mod === "Leitura");
+
+  document.getElementById("campos-pomodoro").style.display = mod === "Pomodoro" ? "block" : "none";
+  document.getElementById("campos-exercicios").style.display = mod === "Exercicios" ? "block" : "none";
+  document.getElementById("campos-leitura").style.display = mod === "Leitura" ? "block" : "none";
+}
+
+function atualizarInterface() {
+  document.getElementById("disc-nome").textContent = discente.getNome();
+  document.getElementById("disc-ra").textContent = "RA: " + discente.getRa();
+  document.getElementById("disc-xp").textContent = `⚡ ${discente.getXpTotal()} XP Acumulados`;
+
+  const pct = meta.calcularPercentual();
+  document.getElementById("meta-tempo").textContent = `${meta.getMinutosCumpridos()} / ${meta.getMetaMinutosSemana()} min`;
+  document.getElementById("meta-pct").textContent = `${pct}%`;
+  document.getElementById("meta-progress").style.width = `${pct}%`;
+
+  const msg = meta.estaCumprida() 
+    ? "🎉 Parabéns! Meta semanal concluída com sucesso!" 
+    : `Faltam ${meta.getMetaMinutosSemana() - meta.getMinutosCumpridos()} minutos para a meta.`;
+  document.getElementById("meta-status-msg").textContent = msg;
+
+  renderizarHistorico();
+}
+
+function renderizarHistorico() {
+  const container = document.getElementById("historico-container");
+  const lista = discente.getHistorico();
+  if (lista.length === 0) {
+    container.innerHTML = `<p style="color:var(--muted); font-size:0.88rem; text-align:center; padding:1.5rem;">Nenhuma sessão de estudo registrada ainda.</p>`;
+    return;
+  }
+
+  container.innerHTML = lista.map(s => {
+    return `
+      <div class="sessao-card ${s.obterModalidade()}">
+        <div class="sessao-head">
+          <span class="sessao-badge">${s.obterModalidade()}</span>
+          <span class="sessao-xp">+${s.calcularXp()} XP</span>
+        </div>
+        <div>${s.gerarFeedback()}</div>
+      </div>
+    `;
+  }).join("");
+}
+
+async function registrarEstudoPBL() {
+  const dIndex = document.getElementById("select-disciplina").value;
+  const disciplina = disciplinas[dIndex];
+  const duracao = parseInt(document.getElementById("input-duracao").value, 10);
+
+  if (!duracao || duracao <= 0) {
+    mostrarToast("Informe uma duração válida em minutos!");
+    return;
+  }
+
+  let sessao;
+  if (modalidadeAtual === "Pomodoro") {
+    const ciclos = parseInt(document.getElementById("input-ciclos").value, 10) || 1;
+    sessao = new SessaoPomodoro(disciplina, duracao, ciclos);
+  } else if (modalidadeAtual === "Exercicios") {
+    const total = parseInt(document.getElementById("input-total-questoes").value, 10) || 10;
+    const acertos = parseInt(document.getElementById("input-acertos").value, 10) || 0;
+    sessao = new SessaoExercicios(disciplina, duracao, total, acertos);
+  } else {
+    const paginas = parseInt(document.getElementById("input-paginas").value, 10) || 10;
+    const resumo = document.getElementById("check-resumo").checked;
+    sessao = new SessaoLeitura(disciplina, duracao, paginas, resumo);
+  }
+
+  // Registra no modelo orientado a objetos (Missões 2, 4 e 5)
+  discente.registrarEstudo(sessao);
+  meta.registrarAvanco(duracao);
+  atualizarInterface();
+  mostrarToast(`✓ Estudo registrado! +${sessao.calcularXp()} XP`);
+
+  // Envia ao Backend C# / MySQL (Missão 10)
+  if (backendOnline) {
+    try {
+      await clienteApi.registrarSessao({
+        discenteNome: discente.getNome(),
+        disciplina: disciplina.getNome(),
+        tipoModalidade: sessao.obterModalidade(),
+        duracaoMinutos: sessao.getDuracaoMinutos(),
+        xpGanho: sessao.calcularXp(),
+        resumoFeedback: sessao.gerarFeedback()
+      });
+      mostrarToast(`💾 Gravado com sucesso no MySQL!`);
+    } catch (e) {
+      console.warn("Falha ao salvar no backend:", e);
+    }
+  }
+}
+
+function registrarEstudoRapido() {
+  const dIndex = document.getElementById("select-disciplina").value;
+  const disciplina = disciplinas[dIndex];
+  // Demonstra a sobrecarga da Missão 5 (Forma 2)
+  discente.registrarEstudo(disciplina, 25);
+  meta.registrarAvanco(25);
+  atualizarInterface();
+  mostrarToast("⚡ Registro Rápido (Pomodoro 25 min) concluído via Sobrecarga!");
+}
+
+function redefinirMetaUsuario() {
+  const nova = parseInt(document.getElementById("input-nova-meta").value, 10);
+  meta.redefinirMeta(nova);
+  atualizarInterface();
+  mostrarToast(`Meta redefinida para ${meta.getMetaMinutosSemana()} minutos semanais.`);
+}
+
+function dispararAlertaResponsavel() {
+  const canal = document.getElementById("select-canal").value;
+  const pct = meta.calcularPercentual();
+  const msg = pct >= 100.0
+    ? `Parabéns! ${discente.getNome()} atingiu 100% da meta semanal de estudos (${meta.getMinutosCumpridos()} min)!`
+    : `Acompanhamento: ${discente.getNome()} realizou ${meta.getMinutosCumpridos()} de ${meta.getMetaMinutosSemana()} min (${pct}% da meta).`;
+
+  mostrarToast(`[Alerta via ${canal.toUpperCase()} para carlos@email.com]: ${msg}`);
+}
+
+async function testarConexaoBackend() {
+  const dot = document.getElementById("status-dot");
+  const txt = document.getElementById("status-text");
+  try {
+    const st = await clienteApi.obterStatus();
+    backendOnline = true;
+    dot.className = "status-dot " + (st.usandoMySql ? "online" : "fallback");
+    txt.textContent = st.usandoMySql ? "Conectado ao MySQL (Backend C#)" : "Modo Fallback Local (Backend C#)";
+  } catch (e) {
+    backendOnline = false;
+    dot.className = "status-dot";
+    txt.textContent = "Backend Offline (Inicie BackendEstudoAPI.exe)";
+  }
+}
+
+async function sincronizarComBackend() {
+  await testarConexaoBackend();
+  if (!backendOnline) {
+    mostrarToast("Backend não está ativo em http://localhost:5080!");
+    return;
+  }
+  try {
+    const sessoesServidor = await clienteApi.listarSessoes(discente.getNome());
+    mostrarToast(`Recuperadas ${sessoesServidor.length} sessões gravadas no servidor!`);
+  } catch (e) {
+    mostrarToast("Erro ao sincronizar com backend.");
+  }
+}
+
+function mostrarToast(msg) {
+  const area = document.getElementById("toast-area");
+  const t = document.createElement("div");
+  t.className = "toast";
+  t.textContent = msg;
+  area.appendChild(t);
+  setTimeout(() => t.remove(), 3500);
+}
+</script>
+</body>
+</html>

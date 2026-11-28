@@ -1,0 +1,650 @@
+[
+  {
+    "id": "a2-ex-01",
+    "aula": "a2",
+    "titulo": "Classe Carro",
+    "texto": "Aula 2 · Exercícios · 1 de 9 Exercício 1 — Classe Carro básico Crie a classe Carro com as propriedades Marca , Modelo , Cor e VelocidadeAtual (iniciando em 0). Adicione os métodos Acelerar() (soma 10 à velocidade) e Frear() (subtrai 10, sem deixar ficar negativa). Instancie dois carros diferentes, acelere um deles 3 vezes e mostre a velocidade final de cada um no console. C# Carro carro1 = new Carro(\"Fiat\", \"Uno\", \"prata\"); Carro carro2 = new Carro(\"Toyota\", \"Corolla\", \"preto\"); // ... Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "a2-ex-02",
+    "aula": "a2",
+    "titulo": "Classe Livro",
+    "texto": "Aula 2 · Exercícios · 2 de 9 Exercício 2 — Classe Livro básico Crie a classe Livro com Titulo , Autor , NumPaginas e PaginaAtual (iniciando em 0). Adicione o método LerAte(int pagina) , que atualiza PaginaAtual apenas se o valor não ultrapassar NumPaginas . Instancie três livros e imprima quantas páginas faltam para terminar cada um. Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "a2-ex-03",
+    "aula": "a2",
+    "titulo": "Classe ContaBancaria",
+    "texto": "Aula 2 · Exercícios · 3 de 9 Exercício 3 — Classe ContaBancaria básico Crie a classe ContaBancaria com Titular e Saldo (inicial opcional, padrão 0). Adicione Depositar(decimal valor) e Sacar(decimal valor) — o saque só deve ser realizado se houver saldo suficiente; caso contrário, exiba uma mensagem no console. Crie duas contas, faça alguns depósitos e saques, e teste o caso de saque sem saldo. Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "a2-ex-04",
+    "aula": "a2",
+    "titulo": "Classe Retangulo",
+    "texto": "Aula 2 · Exercícios · 4 de 9 Exercício 4 — Classe Retangulo intermediário Crie a classe Retangulo com Largura e Altura , e os métodos CalcularArea() e CalcularPerimetro() . Crie uma List&lt;Retangulo&gt; com pelo menos 4 retângulos de tamanhos diferentes e calcule, usando um foreach (ou Sum do LINQ), a soma total das áreas . Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "a2-ex-05",
+    "aula": "a2",
+    "titulo": "Classe Aluno",
+    "texto": "Aula 2 · Exercícios · 5 de 9 Exercício 5 — Classe Aluno intermediário Crie a classe Aluno com Nome e Notas (uma List&lt;double&gt; ). Adicione o método CalcularMedia() , que retorna a média das notas. Instancie uma lista de 5 alunos com notas variadas e imprima apenas os nomes dos aprovados (média maior ou igual a 6). Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "a2-ex-06",
+    "aula": "a2",
+    "titulo": "Classe Produto",
+    "texto": "Aula 2 · Exercícios · 6 de 9 Exercício 6 — Classe Produto intermediário Crie a classe Produto com Nome , Preco e QuantidadeEmEstoque . Adicione: AplicarDesconto(double percentual) — reduz o Preco proporcionalmente; Vender(int qtd) — reduz o estoque, mas só se houver quantidade suficiente; caso contrário, avisa que o estoque é insuficiente. Crie 3 produtos, aplique um desconto em um deles e simule algumas vendas (incluindo uma que deve falhar por falta de estoque). Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "a2-ex-07",
+    "aula": "a2",
+    "titulo": "Cadastro de Pets",
+    "texto": "Aula 2 · Exercícios · 7 de 9 Exercício 7 — Cadastro de Pets desafio Crie a classe Pet com Nome , Especie (ex: \"cachorro\", \"gato\"), Idade e Dono . Depois: crie uma List&lt;Pet&gt; com pelo menos 6 pets de espécies variadas; filtre (com foreach + if , ou Where do LINQ) apenas os pets de uma espécie escolhida; calcule a idade média de todos os pets cadastrados. Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "a2-ex-08",
+    "aula": "a2",
+    "titulo": "Agenda de Contatos",
+    "texto": "Aula 2 · Exercícios · 8 de 9 Exercício 8 — Agenda de Contatos desafio Crie a classe Contato com Nome , Telefone e Email . Construa uma List&lt;Contato&gt; e implemente dois métodos (podem ser estáticos, fora da classe Contato ): BuscarPorNome(List&lt;Contato&gt; agenda, string nome) — retorna o contato cujo nome contenha o texto buscado; RemoverPorTelefone(List&lt;Contato&gt; agenda, string telefone) — remove o contato correspondente da lista. Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "a2-ex-09",
+    "aula": "a2",
+    "titulo": "Múltiplas classes no mesmo programa",
+    "texto": "Aula 2 · Exercícios · 9 de 9 Exercício 9 — Múltiplas classes no mesmo programa desafio Reaproveitando o projeto da aula ( Personagem.cs ), crie uma nova classe independente Quadrado (com X , Y , Lado , Cor e um método Desenhar() que imprima uma representação textual, como fizemos com Personagem ). Adapte o menu do Program.cs para permitir escolher, ao criar um novo objeto, se ele será um Personagem ou um Quadrado — reforçando que várias classes diferentes podem coexistir no mesmo programa. Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "a3-ex-01",
+    "aula": "a3",
+    "titulo": "Classe Carro",
+    "texto": "Aula 3 · Exercícios · 1 de 9 Exercício 1 — Classe Carro básico Crie a classe Carro com os atributos marca , modelo , cor e velocidadeAtual (iniciando em 0). Adicione os métodos acelerar() (soma 10 à velocidade) e frear() (subtrai 10, sem deixar ficar negativa). Instancie dois carros diferentes, acelere um deles 3 vezes e mostre a velocidade final de cada um no console. JavaScript const carro1 = new Carro(\"Fiat\", \"Uno\", \"prata\"); const carro2 = new Carro(\"Toyota\", \"Corolla\", \"preto\"); // ... Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "a3-ex-02",
+    "aula": "a3",
+    "titulo": "Classe Livro",
+    "texto": "Aula 3 · Exercícios · 2 de 9 Exercício 2 — Classe Livro básico Crie a classe Livro com titulo , autor , numPaginas e paginaAtual (iniciando em 0). Adicione o método lerAte(pagina) , que atualiza paginaAtual apenas se o valor não ultrapassar numPaginas . Instancie três livros e imprima quantas páginas faltam para terminar cada um. Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "a3-ex-03",
+    "aula": "a3",
+    "titulo": "Classe ContaBancaria",
+    "texto": "Aula 3 · Exercícios · 3 de 9 Exercício 3 — Classe ContaBancaria básico Crie a classe ContaBancaria com titular e saldo (inicial opcional, padrão 0). Adicione depositar(valor) e sacar(valor) — o saque só deve ser realizado se houver saldo suficiente; caso contrário, exiba uma mensagem no console. Crie duas contas, faça alguns depósitos e saques, e teste o caso de saque sem saldo. Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "a3-ex-04",
+    "aula": "a3",
+    "titulo": "Classe Retangulo",
+    "texto": "Aula 3 · Exercícios · 4 de 9 Exercício 4 — Classe Retangulo intermediário Crie a classe Retangulo com largura e altura , e os métodos calcularArea() e calcularPerimetro() . Crie um array com pelo menos 4 retângulos de tamanhos diferentes e calcule, usando um laço (ou reduce ), a soma total das áreas . Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "a3-ex-05",
+    "aula": "a3",
+    "titulo": "Classe Aluno",
+    "texto": "Aula 3 · Exercícios · 5 de 9 Exercício 5 — Classe Aluno intermediário Crie a classe Aluno com nome e notas (um array de números). Adicione o método calcularMedia() , que retorna a média das notas. Instancie uma lista de 5 alunos com notas variadas e imprima apenas os nomes dos aprovados (média maior ou igual a 6). Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "a3-ex-06",
+    "aula": "a3",
+    "titulo": "Classe Produto",
+    "texto": "Aula 3 · Exercícios · 6 de 9 Exercício 6 — Classe Produto intermediário Crie a classe Produto com nome , preco e quantidadeEmEstoque . Adicione: aplicarDesconto(percentual) — reduz o preco proporcionalmente; vender(qtd) — reduz o estoque, mas só se houver quantidade suficiente; caso contrário, avisa que o estoque é insuficiente. Crie 3 produtos, aplique um desconto em um deles e simule algumas vendas (incluindo uma que deve falhar por falta de estoque). Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "a3-ex-07",
+    "aula": "a3",
+    "titulo": "Cadastro de Pets",
+    "texto": "Aula 3 · Exercícios · 7 de 9 Exercício 7 — Cadastro de Pets desafio Crie a classe Pet com nome , especie (ex: \"cachorro\", \"gato\"), idade e dono . Depois: crie um array com pelo menos 6 pets de espécies variadas; use filter para listar apenas os pets de uma espécie escolhida; calcule a idade média de todos os pets cadastrados. Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "a3-ex-08",
+    "aula": "a3",
+    "titulo": "Agenda de Contatos",
+    "texto": "Aula 3 · Exercícios · 8 de 9 Exercício 8 — Agenda de Contatos desafio Crie a classe Contato com nome , telefone e email . Construa um array de contatos e implemente duas funções (fora da classe, operando sobre o array): buscarPorNome(agenda, nome) — retorna o contato cujo nome contenha o texto buscado; removerPorTelefone(agenda, telefone) — remove o contato correspondente da lista. Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "a3-ex-09",
+    "aula": "a3",
+    "titulo": "Fábrica de figuras geométricas",
+    "texto": "Aula 3 · Exercícios · 9 de 9 Exercício 9 — Fábrica de figuras geométricas desafio Reaproveitando a demonstração da aula ( index.html / app.js ), crie uma nova classe Quadrado (com x , y , lado , cor e um método desenhar(ctx) que use ctx.fillRect ). Adapte o clique no canvas para instanciar um Quadrado em vez de um Personagem , com lado e cor aleatórios a cada clique. Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "a4-ex-01",
+    "aula": "a4",
+    "titulo": "Modelagem de Abstração (Console Application)",
+    "texto": "Aula 4 · Exercícios · 1 de 2 Exercício 1 — Modelagem de Abstração (Console Application) básico Objetivo: Compreender o conceito de classes abstratas e herança obrigatória de métodos abstratos. Uma empresa de transporte precisa de um sistema para calcular a taxa de entrega de encomendas. 1. Crie uma classe abstrata chamada Encomenda com as seguintes características: - Campos privados: peso (double) e enderecoDestino (string), acessados por Get...() e Set...() . - Construtor que inicializa o peso e o endereço. - Método abstrato: public abstract double CalcularFrete() . - Método concreto: public void ExibirResumo() que imprime o endereço, peso e valor do frete calculado. 2. Criar as subclasses concretas: - EncomendaPadrao : O frete é calculado multiplicando o peso por R$ 5,00. - EncomendaExpressa : O frete é calculado multiplicando o peso por R$ 8,00, acrescido de uma taxa fixa de urgência de R$ 15,00. 3. No Program.cs , tente instanciar a classe Encomenda (observe o erro de compilação) e em seguida instancie um objeto de cada subclasse executando o cálculo de frete. Seu rascunho (fica salvo só neste navegador) Mostrar resposta Resposta C# using System; namespace ExerciciosAula04 { public abstract class Encomenda { private double peso; private string enderecoDestino; public double GetPeso() { return peso; } public void SetPeso(double nv) { peso = nv; } public string GetEnderecoDestino() { return enderecoDestino; } public void SetEnderecoDestino(string nv) { enderecoDestino = nv; } public Encomenda(double peso, string enderecoDestino) { SetPeso(peso); SetEnderecoDestino(enderecoDestino); } public abstract double CalcularFrete(); public void ExibirResumo() { Console.WriteLine($&quot;Destino: {GetEnderecoDestino()} | Peso: {GetPeso()} kg | Frete: R$ {CalcularFrete():F2}&quot;); } } public class EncomendaPadrao : Encomenda { public EncomendaPadrao(double peso, string endereco) : base(peso, endereco) { } public override double CalcularFrete() { return GetPeso() * 5.0; } } public class EncomendaExpressa : Encomenda { public EncomendaExpressa(double peso, string endereco) : base(peso, endereco) { } public override double CalcularFrete() { return (GetPeso() * 8.0) + 15.0; } } }"
+  },
+  {
+    "id": "a4-ex-02",
+    "aula": "a4",
+    "titulo": "Construção de Interface Gráfica Básica (Windows Forms)",
+    "texto": "Aula 4 · Exercícios · 2 de 2 Exercício 2 — Construção de Interface Gráfica Básica (Windows Forms) intermediário Objetivo: Criar um formulário interativo utilizando Label , TextBox , Button , PictureBox e validações com TryParse . Crie uma aplicação em Windows Forms chamada Calculadora de Desconto de Loja : 1. Crie um Form contendo: - Um Label de título: \"Calculadora de Desconto FECAP Store\". - Um Label e um TextBox ( txtPreco ) para o preço original do produto. - Um Label e um TextBox ( txtPorcentagem ) para a porcentagem de desconto. - Um Button ( btnCalcular ) com o texto \"Calcular Preço Final\". - Um Label ( lblResultado ) para exibir o resultado. - Um PictureBox ( picBanner ) exibindo um ícone/imagem promocional. 2. Ao clicar no botão btnCalcular : - Validar se os campos numéricos são válidos usando double.TryParse . Caso contrário, exibir MessageBox.Show() com alerta de erro. - Calcular o valor do desconto e o preço final. - Exibir o resultado formatado no lblResultado . Seu rascunho (fica salvo só neste navegador) Mostrar resposta Resposta C# private void btnCalcular_Click(object sender, EventArgs e) { // Validação com TryParse if (!double.TryParse(txtPreco.Text, out double precoOriginal) || precoOriginal &lt;= 0) { MessageBox.Show(&quot;Preço inválido! Digite um valor numérico positivo.&quot;, &quot;Erro&quot;, MessageBoxButtons.OK, MessageBoxIcon.Warning); txtPreco.Focus(); return; } if (!double.TryParse(txtPorcentagem.Text, out double porcentagem) || porcentagem &lt; 0 || porcentagem &gt; 100) { MessageBox.Show(&quot;Porcentagem inválida! Digite um valor entre 0 e 100.&quot;, &quot;Erro&quot;, MessageBoxButtons.OK, MessageBoxIcon.Warning); txtPorcentagem.Focus(); return; } // Cálculo double valorDesconto = precoOriginal * (porcentagem / 100.0); double precoFinal = precoOriginal - valorDesconto; // Exibição no Label lblResultado.Text = $&quot;Preço Original: R$ {precoOriginal:F2}\\n&quot; + $&quot;Desconto ({porcentagem}%): R$ {valorDesconto:F2}\\n&quot; + $&quot;Preço Final com Desconto: R$ {precoFinal:F2}&quot;; lblResultado.ForeColor = Color.LightGreen; }"
+  },
+  {
+    "id": "rev-ex-01",
+    "aula": "rev",
+    "titulo": "Classe Filme",
+    "texto": "Revisão · Exercícios · 1 de 30 Exercício 1 — Classe Filme Classes e Objetos Crie a classe Filme com Titulo , Diretor , AnoLancamento e Duracao (em minutos). Adicione o método ResumoFicha() , que imprime os dados formatados em uma linha. Instancie 3 filmes diferentes e chame ResumoFicha() de cada um. Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "rev-ex-02",
+    "aula": "rev",
+    "titulo": "Classe Funcionario",
+    "texto": "Revisão · Exercícios · 2 de 30 Exercício 2 — Classe Funcionario Classes e Objetos Crie a classe Funcionario com Nome , Cargo e SalarioBase . Adicione o método CalcularSalarioComBonus(double percentual) , que retorna o salário com o percentual de bônus aplicado. Instancie 4 funcionários com cargos diferentes e imprima o salário de cada um com 10% de bônus. Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "rev-ex-03",
+    "aula": "rev",
+    "titulo": "Classe Musica",
+    "texto": "Revisão · Exercícios · 3 de 30 Exercício 3 — Classe Musica Classes e Objetos Crie a classe Musica com Titulo , Artista , DuracaoSegundos e Genero . Adicione FormatarDuracao() , que retorna a duração no formato \"mm:ss\" . Crie uma List&lt;Musica&gt; com 5 músicas e some a duração total. Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "rev-ex-04",
+    "aula": "rev",
+    "titulo": "Classe Cliente",
+    "texto": "Revisão · Exercícios · 4 de 30 Exercício 4 — Classe Cliente Classes e Objetos Crie a classe Cliente com Nome , CPF e Email . Adicione AtualizarEmail(string novoEmail) . Instancie 3 clientes e atualize o e-mail de um deles, mostrando antes e depois. Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "rev-ex-05",
+    "aula": "rev",
+    "titulo": "Classe Termometro",
+    "texto": "Revisão · Exercícios · 5 de 30 Exercício 5 — Classe Termometro Classes e Objetos Crie a classe Termometro com Local e TemperaturaAtual . Adicione Aumentar(double graus) e Diminuir(double graus) . Instancie 2 termômetros em locais diferentes e simule variações. Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "rev-ex-06",
+    "aula": "rev",
+    "titulo": "Classe Jogador",
+    "texto": "Revisão · Exercícios · 6 de 30 Exercício 6 — Classe Jogador Classes e Objetos Crie a classe Jogador com Nome , Vida (100) e Pontuacao (0). Adicione ReceberDano(int quantidade) (sem vida negativa) e GanharPontos(int quantidade) . Instancie 2 jogadores e simule uma partida curta. Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "rev-ex-07",
+    "aula": "rev",
+    "titulo": "Classe Pedido",
+    "texto": "Revisão · Exercícios · 7 de 30 Exercício 7 — Classe Pedido Classes e Objetos Crie a classe Pedido com NumeroPedido , Cliente , ValorTotal e Status (inicia \"Pendente\" ). Adicione AvancarStatus() , seguindo \"Pendente\" → \"Em preparo\" → \"A caminho\" → \"Entregue\" . Instancie 3 pedidos e avance o status de cada um algumas vezes. Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "rev-ex-08",
+    "aula": "rev",
+    "titulo": "Classe Disciplina",
+    "texto": "Revisão · Exercícios · 8 de 30 Exercício 8 — Classe Disciplina Classes e Objetos Crie a classe Disciplina com Nome , CargaHoraria e Professor . Adicione ExibirFicha() . Crie uma List&lt;Disciplina&gt; com a grade de um semestre e some a carga horária total (sem LINQ). Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "rev-ex-09",
+    "aula": "rev",
+    "titulo": "Classe Bateria",
+    "texto": "Revisão · Exercícios · 9 de 30 Exercício 9 — Classe Bateria Classes e Objetos Crie a classe Bateria com Nivel (100) e Carregando (bool, false ). Adicione Descarregar(int quantidade) e Carregar(int quantidade) , limitando entre 0 e 100. Instancie 2 baterias e simule um ciclo de uso e recarga. Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "rev-ex-10",
+    "aula": "rev",
+    "titulo": "Classe Reserva",
+    "texto": "Revisão · Exercícios · 10 de 30 Exercício 10 — Classe Reserva Classes e Objetos Crie a classe Reserva com Hospede , NumeroQuarto , Diarias e ValorDiaria . Adicione CalcularValorTotal() . Instancie 4 reservas e, com foreach (sem LINQ), descubra qual tem o maior valor total. Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "rev-ex-11",
+    "aula": "rev",
+    "titulo": "Veiculo e Moto",
+    "texto": "Revisão · Exercícios · 11 de 30 Exercício 11 — Veiculo e Moto Herança Classe base Veiculo ( Marca , Modelo , VelocidadeAtual ) com método virtual Acelerar() (+10). Subclasse Moto : Veiculo sobrescreve Acelerar() (+15). Compare o resultado de 3 chamadas de Acelerar() em cada um. Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "rev-ex-12",
+    "aula": "rev",
+    "titulo": "Funcionario e Gerente",
+    "texto": "Revisão · Exercícios · 12 de 30 Exercício 12 — Funcionario e Gerente Herança Classe base Funcionario ( Nome , SalarioBase ) com virtual CalcularSalario() . Subclasse Gerente : Funcionario adiciona Bonus e sobrescreve o cálculo. Compare os salários de um Funcionario e um Gerente . Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "rev-ex-13",
+    "aula": "rev",
+    "titulo": "Animal, Cachorro e Gato",
+    "texto": "Revisão · Exercícios · 13 de 30 Exercício 13 — Animal, Cachorro e Gato Herança Classe base Animal com virtual EmitirSom() . Subclasses Cachorro (\"Au au!\") e Gato (\"Miau!\"). Monte uma List&lt;Animal&gt; mista e chame EmitirSom() de cada um (polimorfismo). Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "rev-ex-14",
+    "aula": "rev",
+    "titulo": "ContaBancaria e ContaPoupanca",
+    "texto": "Revisão · Exercícios · 14 de 30 Exercício 14 — ContaBancaria e ContaPoupanca Herança Classe base ContaBancaria ( Titular , Saldo , Depositar , Sacar ). Subclasse ContaPoupanca : ContaBancaria adiciona RenderJuros(double taxa) , usando : base(...) no construtor. Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "rev-ex-15",
+    "aula": "rev",
+    "titulo": "Pagamento, PagamentoBoleto e PagamentoCartao",
+    "texto": "Revisão · Exercícios · 15 de 30 Exercício 15 — Pagamento, PagamentoBoleto e PagamentoCartao Herança Classe base Pagamento ( Valor , Data = DateTime.Now ). Subclasses PagamentoBoleto ( CodigoBarras ) e PagamentoCartao ( NumeroCartao ), cada uma chamando : base(valor) . Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "rev-ex-16",
+    "aula": "rev",
+    "titulo": "Personagem, Guerreiro e Mago",
+    "texto": "Revisão · Exercícios · 16 de 30 Exercício 16 — Personagem, Guerreiro e Mago Herança Classe base Personagem ( Nome , Vida ) com virtual Atacar() (dano 10). Subclasses Guerreiro (dano 20) e Mago (dano 15, mas reduz a própria vida em 5 por ataque). Simule uma batalha entre os dois. Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "rev-ex-17",
+    "aula": "rev",
+    "titulo": "Produto e ProdutoImportado",
+    "texto": "Revisão · Exercícios · 17 de 30 Exercício 17 — Produto e ProdutoImportado Herança Classe base Produto ( Nome , Preco ) com virtual PrecoFinal() . Subclasse ProdutoImportado adiciona TaxaImportacao e sobrescreve PrecoFinal() . Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "rev-ex-18",
+    "aula": "rev",
+    "titulo": "Usuario e níveis de acesso",
+    "texto": "Revisão · Exercícios · 18 de 30 Exercício 18 — Usuario e níveis de acesso Herança Classe base Usuario com virtual NivelAcesso() (\"Básico\"). Subclasses UsuarioPremium (\"Premium\") e UsuarioAdmin (\"Administrador\"). Imprima o nível de acesso de uma lista com os três tipos. Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "rev-ex-19",
+    "aula": "rev",
+    "titulo": "FiguraGeometrica, Circulo e Quadrado",
+    "texto": "Revisão · Exercícios · 19 de 30 Exercício 19 — FiguraGeometrica, Circulo e Quadrado Herança Classe base FiguraGeometrica com virtual CalcularArea() (retorna 0). Subclasses Circulo ( Raio ) e Quadrado ( Lado ) sobrescrevem com a fórmula correta. Some a área total de uma lista de figuras variadas. Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "rev-ex-20",
+    "aula": "rev",
+    "titulo": "Herança em cadeia: Funcionario → Supervisor → SupervisorSenior",
+    "texto": "Revisão · Exercícios · 20 de 30 Exercício 20 — Herança em cadeia: Funcionario → Supervisor → SupervisorSenior Herança Supervisor : Funcionario adiciona bônus de supervisão. SupervisorSenior : Supervisor adiciona bônus extra de senioridade. Mostre que o objeto SupervisorSenior acessa tudo da cadeia inteira. Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "rev-ex-21",
+    "aula": "rev",
+    "titulo": "FormaDePagamento (streaming)",
+    "texto": "Revisão · Exercícios · 21 de 30 Exercício 21 — FormaDePagamento (streaming) Abstração Classe abstrata FormaDePagamento ( ValorMensal , DataAssinatura , método abstrato AplicarDesconto() ). Subclasses AssinaturaAnual (10% off) e AssinaturaEstudante (20% off). Tente instanciar a classe abstrata direto e observe o erro de compilação. Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "rev-ex-22",
+    "aula": "rev",
+    "titulo": "Funcionario abstrato: CLT x PJ",
+    "texto": "Revisão · Exercícios · 22 de 30 Exercício 22 — Funcionario abstrato: CLT x PJ Abstração Classe abstrata Funcionario com método abstrato CalcularSalario() . FuncionarioCLT (fixo) e FuncionarioPJ (base + notas fiscais do mês). Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "rev-ex-23",
+    "aula": "rev",
+    "titulo": "Notificacao: Email, SMS e Push",
+    "texto": "Revisão · Exercícios · 23 de 30 Exercício 23 — Notificacao: Email, SMS e Push Abstração Classe abstrata Notificacao com método abstrato Enviar() . Subclasses NotificacaoEmail , NotificacaoSMS e NotificacaoPush . Percorra uma List&lt;Notificacao&gt; mista chamando Enviar() . Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "rev-ex-24",
+    "aula": "rev",
+    "titulo": "Funcionario de escola: método concreto + abstrato",
+    "texto": "Revisão · Exercícios · 24 de 30 Exercício 24 — Funcionario de escola: método concreto + abstrato Abstração Classe abstrata Funcionario com Apresentar() concreto e DescreverFuncao() abstrato. Subclasses: Professor , Coordenador , Secretario . Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "rev-ex-25",
+    "aula": "rev",
+    "titulo": "Conta abstrata: Corrente x Universitária",
+    "texto": "Revisão · Exercícios · 25 de 30 Exercício 25 — Conta abstrata: Corrente x Universitária Abstração Classe abstrata Conta com Depositar / Sacar concretos e CalcularTarifaMensal() abstrato. ContaCorrente (tarifa fixa) e ContaUniversitaria (tarifa zero). Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "rev-ex-26",
+    "aula": "rev",
+    "titulo": "Veiculo abstrato: Flex x Elétrico",
+    "texto": "Revisão · Exercícios · 26 de 30 Exercício 26 — Veiculo abstrato: Flex x Elétrico Abstração Classe abstrata Veiculo com CalcularAutonomia(double quantidade) abstrato. VeiculoFlex e VeiculoEletrico , cada uma com sua fórmula. Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "rev-ex-27",
+    "aula": "rev",
+    "titulo": "Desconto: Percentual x Fixo",
+    "texto": "Revisão · Exercícios · 27 de 30 Exercício 27 — Desconto: Percentual x Fixo Abstração Classe abstrata Desconto com Aplicar(double valorOriginal) abstrato. DescontoPercentual e DescontoFixo . Compare os dois tipos aplicados sobre o mesmo valor. Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "rev-ex-28",
+    "aula": "rev",
+    "titulo": "Funcionario abstrato: Horista x Mensalista (com lista)",
+    "texto": "Revisão · Exercícios · 28 de 30 Exercício 28 — Funcionario abstrato: Horista x Mensalista (com lista) Abstração Classe abstrata Funcionario com CalcularPagamento() abstrato. FuncionarioHorista e FuncionarioMensalista . Some o total da folha percorrendo uma List&lt;Funcionario&gt; mista (polimorfismo). Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "rev-ex-29",
+    "aula": "rev",
+    "titulo": "FormaGeometrica3D: Cubo x Esfera",
+    "texto": "Revisão · Exercícios · 29 de 30 Exercício 29 — FormaGeometrica3D: Cubo x Esfera Abstração Classe abstrata FormaGeometrica3D com CalcularVolume() abstrato e Descrever() concreto. Subclasses Cubo e Esfera . Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "rev-ex-30",
+    "aula": "rev",
+    "titulo": "Tudo junto: abstração + herança em cadeia + polimorfismo",
+    "texto": "Revisão · Exercícios · 30 de 30 Exercício 30 — Tudo junto: abstração + herança em cadeia + polimorfismo Abstração Classe abstrata Funcionario ( CalcularSalario() abstrato). Subclasses concretas Vendedor (comissão) e Gerente (bônus fixo). Depois, GerenteRegional : Gerente (herança em cadeia a partir de uma subclasse concreta) adiciona bônus por regional. Some o total da folha de pagamento de uma List&lt;Funcionario&gt; com os três tipos, usando foreach (sem LINQ). Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "a5-ex-01",
+    "aula": "a5",
+    "titulo": "Classe Pessoa",
+    "texto": "Aula 5 · Exercícios · 1 de 9 Exercício 1 — Classe Pessoa básico Crie a classe Pessoa com campos privados nome e idade , acessados por Get...() e Set...() . Adicione Aniversario() (soma 1 à idade somente se ela ainda for menor que 120) e DefinirIdade(int novaIdade) , que só aceita valores entre 0 e 120. Instancie uma pessoa, chame Aniversario() algumas vezes e tente DefinirIdade(-5) para confirmar que é recusado. Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "a5-ex-02",
+    "aula": "a5",
+    "titulo": "Classe Termometro",
+    "texto": "Aula 5 · Exercícios · 2 de 9 Exercício 2 — Classe Termometro básico Crie a classe Termometro com o campo privado temperaturaAtual , acessado por GetTemperaturaAtual() e SetTemperaturaAtual() . Adicione RegistrarTemperatura(double valor) , que só aceita valores entre -50 e 60 graus. Teste registrando uma temperatura válida e depois uma fora do intervalo. Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "a5-ex-03",
+    "aula": "a5",
+    "titulo": "Classe Produto",
+    "texto": "Aula 5 · Exercícios · 3 de 9 Exercício 3 — Classe Produto básico Crie a classe Produto com campos privados nome e preco , acessados por métodos Get...() e Set...() . Adicione AlterarPreco(decimal novoPreco) , que só aceita valores maiores que zero. Tente alterar o preço para um valor negativo e depois para um valor válido. Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "a5-ex-04",
+    "aula": "a5",
+    "titulo": "Classe Funcionario",
+    "texto": "Aula 5 · Exercícios · 4 de 9 Exercício 4 — Classe Funcionario intermediário Crie a classe Funcionario com campos privados nome e salarioBase , acessados por métodos Get...() e Set...() . Adicione AumentarSalario(double percentual) , que só aceita percentuais entre 0 e 100. Simule dois aumentos, um válido e um inválido. Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "a5-ex-05",
+    "aula": "a5",
+    "titulo": "Classe Estoque",
+    "texto": "Aula 5 · Exercícios · 5 de 9 Exercício 5 — Classe Estoque intermediário Crie a classe Estoque com campos privados nomeProduto e quantidade (sempre &gt;= 0), acessados por métodos Get...() e Set...() . Adicione Entrada(int quantidade) (aceita apenas quantidades maiores que zero) e Saida(int quantidade) (também aceita apenas quantidades maiores que zero e só ocorre se houver quantidade suficiente). Simule entradas e saídas, incluindo uma saída maior que o estoque disponível. Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "a5-ex-06",
+    "aula": "a5",
+    "titulo": "Classe Usuario com senha",
+    "texto": "Aula 5 · Exercícios · 6 de 9 Exercício 6 — Classe Usuario com senha intermediário Crie a classe Usuario com o campo privado nomeUsuario , acessado por GetNomeUsuario() / SetNomeUsuario() , e um campo senha totalmente privado. Adicione ValidarSenha(string senhaDigitada) e AlterarSenha(string senhaAtual, string novaSenha) , que só troca a senha se senhaAtual bater. Teste alterando a senha corretamente e depois com a senha atual errada. Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "a5-ex-07",
+    "aula": "a5",
+    "titulo": "Estendendo ContaBancaria com histórico",
+    "texto": "Aula 5 · Exercícios · 7 de 9 Exercício 7 — Estendendo ContaBancaria com histórico desafio Reaproveitando a classe ContaBancaria da aula, adicione um campo privado List&lt;string&gt; historico (não exposto diretamente). Registre uma linha a cada depósito ou saque bem-sucedido e adicione ExibirHistorico() como única forma de ler o histórico de fora da classe. Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "a5-ex-08",
+    "aula": "a5",
+    "titulo": "Classe CartaoPresente",
+    "texto": "Aula 5 · Exercícios · 8 de 9 Exercício 8 — Classe CartaoPresente desafio Crie a classe CartaoPresente com campos privados codigo e saldoDisponivel , acessados por Get...() / Set...() . Adicione Resgatar(decimal valor) , que nunca deixa o saldo ficar negativo. Crie 2 cartões e simule resgates, incluindo uma tentativa acima do saldo disponível. Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "a5-ex-09",
+    "aula": "a5",
+    "titulo": "Comparando com e sem encapsulamento",
+    "texto": "Aula 5 · Exercícios · 9 de 9 Exercício 9 — Comparando com e sem encapsulamento desafio Escreva duas versões equivalentes, usando nomes diferentes — por exemplo, ContaSimplesPublica e ContaSimplesEncapsulada — para que possam coexistir no mesmo projeto. A primeira deve ter Saldo totalmente público e a segunda deve ser encapsulada (alterada só por métodos validados). Demonstre um cenário em que a versão pública permite saldo negativo e a encapsulada impede o mesmo cenário. Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "a6-ex-01",
+    "aula": "a6",
+    "titulo": "Animais",
+    "texto": "Aula 6 · Exercícios · 1 de 11 Exercício 1 — Animais básico Crie a classe Animal com o método virtual EmitirSom() . Implemente Cachorro , Gato e Vaca . Coloque os três em uma List&lt;Animal&gt; . Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "a6-ex-02",
+    "aula": "a6",
+    "titulo": "Formas geométricas",
+    "texto": "Aula 6 · Exercícios · 2 de 11 Exercício 2 — Formas geométricas básico Crie uma classe abstrata Forma com CalcularArea() . Implemente retângulo, círculo e triângulo. Calcule a área total percorrendo uma lista de Forma . Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "a6-ex-03",
+    "aula": "a6",
+    "titulo": "Mensagens",
+    "texto": "Aula 6 · Exercícios · 3 de 11 Exercício 3 — Mensagens básico Crie a classe base Mensagem com Formatar() . Faça versões para mensagem curta e mensagem de e-mail. Exiba todas usando uma única função. Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "a6-ex-04",
+    "aula": "a6",
+    "titulo": "Folha de pagamento",
+    "texto": "Aula 6 · Exercícios · 4 de 11 Exercício 4 — Folha de pagamento intermediário Crie uma classe abstrata Funcionario e as classes mensalista, horista e comissionado. Cada uma deve sobrescrever CalcularPagamento() . Some a folha com uma lista polimórfica. Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "a6-ex-05",
+    "aula": "a6",
+    "titulo": "Notificações",
+    "texto": "Aula 6 · Exercícios · 5 de 11 Exercício 5 — Notificações intermediário Crie uma classe base Notificacao e sobrescreva Enviar() para e-mail, SMS e aplicativo. Compare o resultado com uma solução cheia de condicionais. Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "a6-ex-06",
+    "aula": "a6",
+    "titulo": "Herança e base",
+    "texto": "Aula 6 · Exercícios · 6 de 11 Exercício 6 — Herança e base intermediário Crie Relatorio com uma implementação comum de Gerar() . Em RelatorioFinanceiro , use base.Gerar() e acrescente dados específicos. Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "a6-ex-07",
+    "aula": "a6",
+    "titulo": "abstract ou virtual?",
+    "texto": "Aula 6 · Exercícios · 7 de 11 Exercício 7 — abstract ou virtual? intermediário Crie a classe abstrata Veiculo com o campo modelo (Get/Set), um construtor protected , o método abstrato double CalcularPedagio() e o método virtual string Descrever() (padrão: \"veículo\" ). Implemente Carro (R$ 8,00), Moto (R$ 4,00) e Caminhao (R$ 6,50 por eixo). Só Caminhao deve sobrescrever Descrever() . Explique, em comentário, por que um método é abstrato e o outro virtual. Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "a6-ex-08",
+    "aula": "a6",
+    "titulo": "Encontre os erros",
+    "texto": "Aula 6 · Exercícios · 8 de 11 Exercício 8 — Encontre os erros intermediário O código abaixo não compila. Aponte cada erro, diga qual regra de classe abstrata ele viola e corrija. C# public class Instrumento { public abstract void Tocar() { Console.WriteLine(\"...\"); } } public class Violao : Instrumento { } Instrumento i = new Instrumento(); Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "a6-ex-09",
+    "aula": "a6",
+    "titulo": "Descontos",
+    "texto": "Aula 6 · Exercícios · 9 de 11 Exercício 9 — Descontos desafio Modele uma classe abstrata Desconto com Calcular(decimal valor) . Implemente desconto fixo, percentual e progressivo. Processe uma lista sem conhecer o tipo concreto. Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "a6-ex-10",
+    "aula": "a6",
+    "titulo": "Evite conversões desnecessárias",
+    "texto": "Aula 6 · Exercícios · 10 de 11 Exercício 10 — Evite conversões desnecessárias desafio Refatore um código que usa if (objeto is ...) para chamar comportamentos diretamente por polimorfismo. Explique por que a nova solução é mais extensível. Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "a6-ex-11",
+    "aula": "a6",
+    "titulo": "Mini projeto",
+    "texto": "Aula 6 · Exercícios · 11 de 11 Exercício 11 — Mini projeto desafio Crie um sistema de personagens com classe abstrata Personagem e subclasses Guerreiro, Mago e Arqueiro. Cada uma deve sobrescrever Atacar() . Simule uma batalha com uma lista de personagens. Seu rascunho (fica salvo só neste navegador)"
+  },
+  {
+    "id": "a7-ex-01",
+    "aula": "a7",
+    "titulo": "Interface IAnimal",
+    "texto": "Exercícios · 1 de 14 Exercício 1 — Interface IAnimal básico Crie a interface IAnimal com o método void EmitirSom() . Implemente-a em Cachorro e Gato . Monte uma List&lt;IAnimal&gt; e percorra a lista chamando o método. Seu rascunho (fica salvo só neste navegador) Mostrar resposta Resposta C# public interface IAnimal { void EmitirSom(); } public class Cachorro : IAnimal { public void EmitirSom() { Console.WriteLine(\"Au au!\"); } } public class Gato : IAnimal { public void EmitirSom() { Console.WriteLine(\"Miau!\"); } } List&lt;IAnimal&gt; animais = new List&lt;IAnimal&gt;(); animais.Add(new Cachorro()); animais.Add(new Gato()); foreach (IAnimal animal in animais) { animal.EmitirSom(); } Repare: os métodos são public e não usam override ."
+  },
+  {
+    "id": "a7-ex-02",
+    "aula": "a7",
+    "titulo": "Interface ICalculavel",
+    "texto": "Exercícios · 2 de 14 Exercício 2 — Interface ICalculavel básico Declare a interface ICalculavel com double CalcularArea() . Crie Retangulo e Circulo , cada um com sua fórmula. Exiba as áreas e a soma total percorrendo uma lista de ICalculavel . Seu rascunho (fica salvo só neste navegador) Mostrar resposta Resposta C# public interface ICalculavel { double CalcularArea(); } public class Retangulo : ICalculavel { private double largura; private double altura; public Retangulo(double largura, double altura) { this.largura = largura; this.altura = altura; } public double CalcularArea() { return largura * altura; } } public class Circulo : ICalculavel { private double raio; public Circulo(double raio) { this.raio = raio; } public double CalcularArea() { return Math.PI * raio * raio; } } List&lt;ICalculavel&gt; itens = new List&lt;ICalculavel&gt;(); itens.Add(new Retangulo(4, 3)); itens.Add(new Circulo(2)); double total = 0; foreach (ICalculavel item in itens) { double area = item.CalcularArea(); Console.WriteLine($\"Área: {area:F2}\"); total = total + area; } Console.WriteLine($\"Total: {total:F2}\"); saída no console Área: 12,00 Área: 12,57 Total: 24,57 Compare com a Forma abstrata da seção de classes abstratas: aqui não há nome nem ExibirResumo() compartilhados, porque interface não guarda dados nem código."
+  },
+  {
+    "id": "a7-ex-03",
+    "aula": "a7",
+    "titulo": "Verdadeiro ou falso",
+    "texto": "Exercícios · 3 de 14 Exercício 3 — Verdadeiro ou falso básico Classifique cada afirmação como verdadeira (V) ou falsa (F) e corrija as falsas. Uma interface pode ter campos privados. Uma classe abstrata pode ter construtor. Uma classe pode implementar várias interfaces. Uma classe pode herdar de duas classes abstratas. Ao implementar um método de interface, usamos override . Tanto classe abstrata quanto interface podem ser usadas como tipo de uma List . Uma classe abstrata precisa ter pelo menos um método abstrato. Se uma classe tem um método abstract , ela precisa ser abstract . Seu rascunho (fica salvo só neste navegador) Mostrar resposta Resposta V/F Explicação a F Interface não tem campos de instância. Quem guarda estado é a classe que a implementa. b V Ela é chamada pelas subclasses via : base(...) ; normalmente é protected . c V class Relatorio : IIdentificavel, IExportavel . d F C# tem herança simples: uma única classe-base (abstrata ou não). e F override é só para membros abstract / virtual de uma classe-base. Na interface, basta um método public com a mesma assinatura. f V List&lt;Forma&gt; e List&lt;IPagamento&gt; são válidas. g F Pode não ter nenhum; ela é abstrata só para não ser instanciada. h V Senão, erro CS0513 ."
+  },
+  {
+    "id": "a7-ex-04",
+    "aula": "a7",
+    "titulo": "Interface de produto",
+    "texto": "Exercícios · 4 de 14 Exercício 4 — Interface de produto básico Crie a interface IProduto com string GetNome() e decimal GetPreco() . Implemente-a em Livro e Camiseta . Escreva um método static void Imprimir(IProduto p) que exibe os dados sem conhecer as classes concretas. Seu rascunho (fica salvo só neste navegador) Mostrar resposta Resposta C# public interface IProduto { string GetNome(); decimal GetPreco(); } public class Livro : IProduto { private string titulo; private decimal preco; public Livro(string titulo, decimal preco) { this.titulo = titulo; this.preco = preco; } public string GetNome() { return titulo; } public decimal GetPreco() { return preco; } } public class Camiseta : IProduto { private string tamanho; private decimal preco; public Camiseta(string tamanho, decimal preco) { this.tamanho = tamanho; this.preco = preco; } public string GetNome() { return $\"Camiseta {tamanho}\"; } public decimal GetPreco() { return preco; } } static void Imprimir(IProduto p) { Console.WriteLine($\"{p.GetNome()} - R$ {p.GetPreco():F2}\"); } Imprimir(new Livro(\"C# para iniciantes\", 89.90m)); Imprimir(new Camiseta(\"M\", 49.90m)); Cada classe guarda seus próprios campos; a interface só garante que todas sabem responder GetNome() e GetPreco() ."
+  },
+  {
+    "id": "a7-ex-05",
+    "aula": "a7",
+    "titulo": "Múltiplas interfaces",
+    "texto": "Exercícios · 5 de 14 Exercício 5 — Múltiplas interfaces intermediário Crie IRegistravel com void Registrar() e IExportavel com string Exportar() . Faça a classe NotaFiscal (com número e valor) implementar as duas. Mostre que o mesmo objeto pode ser guardado numa variável de cada tipo. Seu rascunho (fica salvo só neste navegador) Mostrar resposta Resposta C# public interface IRegistravel { void Registrar(); } public interface IExportavel { string Exportar(); } public class NotaFiscal : IRegistravel, IExportavel { private int numero; private decimal valor; public NotaFiscal(int numero, decimal valor) { this.numero = numero; this.valor = valor; } public void Registrar() { Console.WriteLine($\"Nota {numero} registrada.\"); } public string Exportar() { return $\"NF;{numero};{valor:F2}\"; } } NotaFiscal nota = new NotaFiscal(1001, 250m); IRegistravel r = nota; // mesmo objeto, visto como \"registrável\" IExportavel e = nota; // mesmo objeto, visto como \"exportável\" r.Registrar(); Console.WriteLine(e.Exportar()); saída no console Nota 1001 registrada. NF;1001;250,00 Pela variável r só dá para chamar Registrar() ; pela e , só Exportar() . O tipo da referência define o que é visível."
+  },
+  {
+    "id": "a7-ex-06",
+    "aula": "a7",
+    "titulo": "Notificações",
+    "texto": "Exercícios · 6 de 14 Exercício 6 — Notificações intermediário Crie INotificador e implemente EmailNotificador , SmsNotificador e ConsoleNotificador . Use uma lista para enviar a mesma mensagem pelos três canais. Depois, explique por que aqui uma interface é melhor do que uma classe abstrata. Seu rascunho (fica salvo só neste navegador) Mostrar resposta Resposta C# public interface INotificador { void Enviar(string mensagem); } public class EmailNotificador : INotificador { public void Enviar(string mensagem) { Console.WriteLine($\"[E-mail] {mensagem}\"); } } public class SmsNotificador : INotificador { public void Enviar(string mensagem) { Console.WriteLine($\"[SMS] {mensagem}\"); } } public class ConsoleNotificador : INotificador { public void Enviar(string mensagem) { Console.WriteLine(mensagem); } } List&lt;INotificador&gt; canais = new List&lt;INotificador&gt;(); canais.Add(new EmailNotificador()); canais.Add(new SmsNotificador()); canais.Add(new ConsoleNotificador()); foreach (INotificador canal in canais) { canal.Enviar(\"Prova na próxima semana.\"); } Justificativa: os três canais não compartilham dados nem código; o único ponto comum é a capacidade de enviar. Uma classe abstrata aqui ficaria só com um método abstrato e ainda impediria esses canais de herdar de outra classe."
+  },
+  {
+    "id": "a7-ex-07",
+    "aula": "a7",
+    "titulo": "Injeção de dependência",
+    "texto": "Exercícios · 7 de 14 Exercício 7 — Injeção de dependência intermediário Crie RelatorioService , que recebe um INotificador no construtor. O método Gerar() deve exibir \"Relatório gerado\" e avisar pelo notificador, sem criar nenhum notificador internamente. Mostre o mesmo serviço funcionando com dois notificadores diferentes. Seu rascunho (fica salvo só neste navegador) Mostrar resposta Resposta C# public class RelatorioService { private INotificador notificador; public RelatorioService(INotificador notificador) { this.notificador = notificador; } public void Gerar() { Console.WriteLine(\"Relatório gerado.\"); notificador.Enviar(\"Seu relatório está pronto.\"); } } RelatorioService s1 = new RelatorioService(new EmailNotificador()); s1.Gerar(); RelatorioService s2 = new RelatorioService(new SmsNotificador()); s2.Gerar(); saída no console Relatório gerado. [E-mail] Seu relatório está pronto. Relatório gerado. [SMS] Seu relatório está pronto. O serviço depende do contrato , não de uma classe concreta. Trocar o canal não exige mexer em RelatorioService ."
+  },
+  {
+    "id": "a7-ex-08",
+    "aula": "a7",
+    "titulo": "Encontre os erros",
+    "texto": "Exercícios · 8 de 14 Exercício 8 — Encontre os erros intermediário O código abaixo tem pelo menos 6 erros . Aponte cada um e diga qual regra ele viola. C# public interface IVoador { private int altitude; public void Voar() { Console.WriteLine(\"Voando\"); } } public abstract class Ave { public abstract void Comer() { } } public class Pato : IVoador, Ave { public override void Voar() { Console.WriteLine(\"Pato voando\"); } } Ave a = new Ave(); Seu rascunho (fica salvo só neste navegador) Mostrar resposta Resposta private int altitude; — interface não tem campos. public void Voar() { ... } — na forma clássica a interface só tem a assinatura: void Voar(); public abstract void Comer() { } — método abstrato não tem corpo ( CS0500 ): public abstract void Comer(); class Pato : IVoador, Ave — a classe-base vem primeiro: class Pato : Ave, IVoador . public override void Voar() — implementação de interface não usa override . E Pato não implementa Comer() ( CS0534 ). new Ave() — classe abstrata não pode ser instanciada ( CS0144 ). C# public interface IVoador { void Voar(); } public abstract class Ave { public abstract void Comer(); } public class Pato : Ave, IVoador { public override void Comer() { Console.WriteLine(\"Pato comendo\"); } public void Voar() { Console.WriteLine(\"Pato voando\"); } } Ave a = new Pato();"
+  },
+  {
+    "id": "a7-ex-09",
+    "aula": "a7",
+    "titulo": "Interface ou classe abstrata?",
+    "texto": "Exercícios · 9 de 14 Exercício 9 — Interface ou classe abstrata? intermediário Para cada situação, escolha interface , classe abstrata ou as duas , e justifique em uma frase. Veículos (carro, moto, caminhão) que têm placa e modelo, e calculam pedágio de jeitos diferentes. Objetos que podem ser comparados por tamanho: arquivos, produtos e cidades. Personagens de um jogo com vida e nível, onde só alguns podem voar. Diferentes formas de calcular frete (Correios, transportadora, retirada na loja), trocáveis no carrinho. Contas bancárias (corrente e poupança) com titular, saldo e depósito igual para todas. Seu rascunho (fica salvo só neste navegador) Mostrar resposta Resposta Escolha Justificativa a Classe abstrata Veiculo Família “é um” com estado comum (placa, modelo) e um método abstrato CalcularPedagio() . b Interface IComparavelPorTamanho Tipos sem relação entre si com a mesma capacidade. c As duas Abstrata Personagem (vida, nível) + interface IVoador só para quem voa. d Interface IFrete Só o comportamento é comum, e a ideia é trocar a implementação (como IPagamento ). e Classe abstrata Conta Família com dados (titular, saldo) e código comum ( Depositar )."
+  },
+  {
+    "id": "a7-ex-10",
+    "aula": "a7",
+    "titulo": "Nova forma de pagamento",
+    "texto": "Exercícios · 10 de 14 Exercício 10 — Nova forma de pagamento desafio Usando o exemplo de pagamentos da aula ( IPagamento e Checkout ), crie PagamentoCrediario : ele divide o valor em parcelas (informadas no construtor), recusa mais de 12 parcelas e exibe o valor de cada parcela. Mostre que nenhuma linha de Checkout precisou mudar. Seu rascunho (fica salvo só neste navegador) Mostrar resposta Resposta C# public class PagamentoCrediario : IPagamento { private int parcelas; public PagamentoCrediario(int parcelas) { this.parcelas = parcelas; } public string GetDescricao() { return $\"Crediário em {parcelas}x\"; } public bool Pagar(decimal valor) { if (valor &lt;= 0 || parcelas &lt; 1 || parcelas &gt; 12) { return false; } decimal parcela = valor / parcelas; Console.WriteLine($\"{parcelas} parcelas de R$ {parcela:F2}.\"); return true; } } Checkout checkout = new Checkout(); checkout.Finalizar(new PagamentoCrediario(4), 120m); checkout.Finalizar(new PagamentoCrediario(18), 120m); saída no console 4 parcelas de R$ 30,00. Crediário em 4x: pagamento aprovado. Crediário em 18x: pagamento recusado. Checkout.Finalizar recebe um IPagamento . Qualquer classe nova que cumpra o contrato já funciona nele: o código existente fica fechado para alteração e aberto para extensão."
+  },
+  {
+    "id": "a7-ex-11",
+    "aula": "a7",
+    "titulo": "Implementação explícita",
+    "texto": "Exercícios · 11 de 14 Exercício 11 — Implementação explícita desafio Crie as interfaces IImpressora e IScanner , ambas com void Iniciar() . A classe Multifuncional implementa as duas, cada uma com uma mensagem diferente. Demonstre as duas chamadas. Seu rascunho (fica salvo só neste navegador) Mostrar resposta Resposta C# public interface IImpressora { void Iniciar(); } public interface IScanner { void Iniciar(); } public class Multifuncional : IImpressora, IScanner { void IImpressora.Iniciar() { Console.WriteLine(\"Imprimindo...\"); } void IScanner.Iniciar() { Console.WriteLine(\"Digitalizando...\"); } } Multifuncional mf = new Multifuncional(); IImpressora impressora = mf; IScanner scanner = mf; impressora.Iniciar(); scanner.Iniciar(); // mf.Iniciar(); // ERRO: o método só existe visto pela interface saída no console Imprimindo... Digitalizando..."
+  },
+  {
+    "id": "a7-ex-12",
+    "aula": "a7",
+    "titulo": "Funcionários e bônus",
+    "texto": "Exercícios · 12 de 14 Exercício 12 — Funcionários e bônus desafio Modele funcionários com uma classe abstrata Funcionario (nome e CalcularPagamento() abstrato) e a interface IBonificavel ( CalcularBonus() ). Crie Estagiario (bolsa fixa, sem bônus) e Vendedor (salário + bônus de 5% sobre vendas). Calcule a folha total e justifique por que cada recurso foi usado. Seu rascunho (fica salvo só neste navegador) Mostrar resposta Resposta C# public abstract class Funcionario { private string nome; public string GetNome() { return nome; } protected Funcionario(string nome) { this.nome = nome; } public abstract decimal CalcularPagamento(); } public interface IBonificavel { decimal CalcularBonus(); } public class Estagiario : Funcionario { private decimal bolsa; public Estagiario(string nome, decimal bolsa) : base(nome) { this.bolsa = bolsa; } public override decimal CalcularPagamento() { return bolsa; } } public class Vendedor : Funcionario, IBonificavel { private decimal salario; private decimal vendas; public Vendedor(string nome, decimal salario, decimal vendas) : base(nome) { this.salario = salario; this.vendas = vendas; } public override decimal CalcularPagamento() { return salario; } public decimal CalcularBonus() { return vendas * 0.05m; } } List&lt;Funcionario&gt; folha = new List&lt;Funcionario&gt;(); folha.Add(new Estagiario(\"Carla\", 1500m)); folha.Add(new Vendedor(\"Diego\", 2500m, 40000m)); decimal total = 0; foreach (Funcionario f in folha) { decimal valor = f.CalcularPagamento(); if (f is IBonificavel) { IBonificavel b = (IBonificavel)f; valor = valor + b.CalcularBonus(); } Console.WriteLine($\"{f.GetNome()}: R$ {valor:F2}\"); total = total + valor; } Console.WriteLine($\"Total da folha: R$ {total:F2}\"); saída no console Carla: R$ 1500,00 Diego: R$ 4500,00 Total da folha: R$ 6000,00 Justificativa: Funcionario é abstrata porque todos compartilham dados ( nome ) e todos precisam calcular o pagamento, cada um do seu jeito. IBonificavel é interface porque é uma capacidade opcional, que só alguns têm."
+  },
+  {
+    "id": "a7-ex-13",
+    "aula": "a7",
+    "titulo": "Refatoração",
+    "texto": "Exercícios · 13 de 14 Exercício 13 — Refatoração desafio Analise a classe abaixo. Ela deveria ser abstrata ou uma interface? Reescreva-a e ajuste Pdf . C# public abstract class Exportador { public abstract string Exportar(string conteudo); public abstract string GetExtensao(); } public class Pdf : Exportador { public override string Exportar(string conteudo) { return \"[PDF] \" + conteudo; } public override string GetExtensao() { return \".pdf\"; } } Seu rascunho (fica salvo só neste navegador) Mostrar resposta Resposta Exportador não tem campos, construtor nem código pronto: só métodos abstratos. Ela está fazendo o papel de um contrato, então deveria ser uma interface . Assim, Pdf fica livre para herdar de outra classe se precisar. C# public interface IExportador { string Exportar(string conteudo); string GetExtensao(); } public class Pdf : IExportador { public string Exportar(string conteudo) // sem override { return \"[PDF] \" + conteudo; } public string GetExtensao() { return \".pdf\"; } } Se mais tarde todos os exportadores precisassem de um campo comum (por exemplo, nomeArquivo ) e de um método pronto ( GerarNomeCompleto() ), aí sim faria sentido uma classe abstrata, que poderia até implementar a interface."
+  },
+  {
+    "id": "a7-ex-14",
+    "aula": "a7",
+    "titulo": "Mini projeto: exportadores",
+    "texto": "Exercícios · 14 de 14 Exercício 14 — Mini projeto: exportadores desafio Crie um sistema de exportação com a interface IExportador (do exercício anterior) e implementações para texto, CSV e JSON. O programa recebe uma lista de exportadores, exporta o mesmo conteúdo em todos os formatos e exibe o nome do arquivo gerado. Acrescentar um formato novo não pode exigir mudança no serviço. Seu rascunho (fica salvo só neste navegador) Mostrar resposta Resposta C# public class ExportadorTexto : IExportador { public string Exportar(string conteudo) { return conteudo; } public string GetExtensao() { return \".txt\"; } } public class ExportadorCsv : IExportador { public string Exportar(string conteudo) { return \"conteudo\\n\" + conteudo; } public string GetExtensao() { return \".csv\"; } } public class ExportadorJson : IExportador { public string Exportar(string conteudo) { return \"{ \\\"conteudo\\\": \\\"\" + conteudo + \"\\\" }\"; } public string GetExtensao() { return \".json\"; } } public class ServicoExportacao { private List&lt;IExportador&gt; exportadores; public ServicoExportacao(List&lt;IExportador&gt; exportadores) { this.exportadores = exportadores; } public void ExportarTudo(string nomeBase, string conteudo) { foreach (IExportador exp in exportadores) { string arquivo = nomeBase + exp.GetExtensao(); Console.WriteLine($\"{arquivo}: {exp.Exportar(conteudo)}\"); } } } List&lt;IExportador&gt; lista = new List&lt;IExportador&gt;(); lista.Add(new ExportadorTexto()); lista.Add(new ExportadorCsv()); lista.Add(new ExportadorJson()); ServicoExportacao servico = new ServicoExportacao(lista); servico.ExportarTudo(\"notas\", \"Ana 9,5\"); Para criar um formato novo (XML, por exemplo), basta uma nova classe que implemente IExportador e adicioná-la à lista. ServicoExportacao não muda."
+  },
+  {
+    "id": "a8-ex-01",
+    "aula": "a8",
+    "titulo": "Classifique os relacionamentos",
+    "texto": "Aula 8 · Exercícios · 1 de 14 Exercício 1 — Classifique os relacionamentos básico Para cada par, diga se o relacionamento mais adequado é dependência , associação , agregação ou composição , e justifique em uma frase. Livro e Capitulo (num sistema de editora) Motorista e Carro (num aplicativo de corridas) Playlist e Musica Impressora com o método Imprimir(Documento doc) Casa e Comodo Departamento e Professor (numa faculdade) Seu rascunho (fica salvo só neste navegador) Mostrar resposta Resposta Composição. O capítulo só existe dentro daquele livro e não é compartilhado com outro. Associação. O motorista usa um carro cadastrado, mas os dois existem de forma independente e não é uma relação todo–parte. Agregação. A música existe sem a playlist e pode estar em várias. Dependência. O documento só aparece como parâmetro; a impressora não o guarda. Composição. Os cômodos são criados com a casa e não existem sem ela. Agregação. O departamento reúne professores, que continuam na faculdade se o departamento for extinto. Os itens b, f e a podem mudar conforme a regra do negócio; o importante é a justificativa usar as perguntas: tem campo? é todo–parte? a parte vive sem o todo?"
+  },
+  {
+    "id": "a8-ex-02",
+    "aula": "a8",
+    "titulo": "Do diagrama para o código: associação",
+    "texto": "Aula 8 · Exercícios · 2 de 14 Exercício 2 — Do diagrama para o código: associação básico Escreva as classes do diagrama abaixo. Departamento tem nome ; Funcionario tem nome e está associado a 1 departamento, recebido no construtor. Crie dois funcionários no mesmo departamento e mostre o nome do departamento de cada um. Diagrama Funcionario ——————————&gt; Departamento 0..* 1 Seu rascunho (fica salvo só neste navegador) Mostrar resposta Resposta C# public class Departamento { private string nome; public string GetNome() { return nome; } public Departamento(string nome) { this.nome = nome; } } public class Funcionario { private string nome; private Departamento departamento; // associação public string GetNome() { return nome; } public Departamento GetDepartamento() { return departamento; } public Funcionario(string nome, Departamento departamento) { this.nome = nome; this.departamento = departamento; } } Departamento ti = new Departamento(\"TI\"); Funcionario bruno = new Funcionario(\"Bruno\", ti); Funcionario carla = new Funcionario(\"Carla\", ti); Console.WriteLine($\"{bruno.GetNome()}: {bruno.GetDepartamento().GetNome()}\"); Console.WriteLine($\"{carla.GetNome()}: {carla.GetDepartamento().GetNome()}\"); O departamento é criado antes e compartilhado pelos dois funcionários: associação."
+  },
+  {
+    "id": "a8-ex-03",
+    "aula": "a8",
+    "titulo": "Identifique a dependência",
+    "texto": "Aula 8 · Exercícios · 3 de 14 Exercício 3 — Identifique a dependência básico Na classe abaixo, quais classes são dependências de GeradorDeRelatorio ? Existe alguma associação? Explique. C# public class GeradorDeRelatorio { private string titulo; public GeradorDeRelatorio(string titulo) { this.titulo = titulo; } public void Gerar(Catalogo catalogo) { Console.WriteLine(titulo); int i = 0; while (i &lt; catalogo.GetQuantidade()) { Produto p = catalogo.GetProduto(i); Console.WriteLine($\"{p.GetNome()} - R$ {p.GetPreco():F2}\"); i = i + 1; } } } Seu rascunho (fica salvo só neste navegador) Mostrar resposta Resposta Catalogo (parâmetro de Gerar ) e Produto (variável local p ) são dependências : aparecem só dentro do método. Não há associação com nenhuma classe da loja: o único campo é titulo , do tipo string . Tipos básicos como string , int e decimal não costumam ser desenhados como relacionamentos; eles aparecem como atributos."
+  },
+  {
+    "id": "a8-ex-04",
+    "aula": "a8",
+    "titulo": "Agregação: Playlist",
+    "texto": "Aula 8 · Exercícios · 4 de 14 Exercício 4 — Agregação: Playlist básico Crie Musica ( titulo , artista , duracaoEmSegundos ) e Playlist ( nome e uma lista de músicas) com AdicionarMusica(Musica m) , CalcularDuracaoTotal() e Listar() . No Main , coloque a mesma música em duas playlists e mostre a duração total de cada uma. Seu rascunho (fica salvo só neste navegador) Mostrar resposta Resposta C# public class Musica { private string titulo; private string artista; private int duracaoEmSegundos; public string GetTitulo() { return titulo; } public int GetDuracao() { return duracaoEmSegundos; } public Musica(string titulo, string artista, int duracaoEmSegundos) { this.titulo = titulo; this.artista = artista; this.duracaoEmSegundos = duracaoEmSegundos; } } public class Playlist { private string nome; private List&lt;Musica&gt; musicas; // agregação public Playlist(string nome) { this.nome = nome; musicas = new List&lt;Musica&gt;(); } public void AdicionarMusica(Musica m) // recebe pronta { if (m != null) { musicas.Add(m); } } public int CalcularDuracaoTotal() { int total = 0; foreach (Musica m in musicas) { total = total + m.GetDuracao(); } return total; } public void Listar() { Console.WriteLine($\"Playlist {nome}:\"); foreach (Musica m in musicas) { Console.WriteLine($\" {m.GetTitulo()}\"); } } } Musica m1 = new Musica(\"Aquarela\", \"Toquinho\", 260); Musica m2 = new Musica(\"Garota de Ipanema\", \"Tom Jobim\", 200); Playlist estudo = new Playlist(\"Estudo\"); Playlist viagem = new Playlist(\"Viagem\"); estudo.AdicionarMusica(m1); estudo.AdicionarMusica(m2); viagem.AdicionarMusica(m1); // a mesma música nas duas Console.WriteLine(estudo.CalcularDuracaoTotal()); // 460 Console.WriteLine(viagem.CalcularDuracaoTotal()); // 260"
+  },
+  {
+    "id": "a8-ex-05",
+    "aula": "a8",
+    "titulo": "Composição: Casa e Comodo",
+    "texto": "Aula 8 · Exercícios · 5 de 14 Exercício 5 — Composição: Casa e Comodo intermediário Crie Comodo ( nome , area ) e Casa ( endereco e a lista de cômodos). A casa deve criar os próprios cômodos em AdicionarComodo(string nome, double area) e oferecer CalcularAreaTotal() . Nenhum método pode devolver a lista. Seu rascunho (fica salvo só neste navegador) Mostrar resposta Resposta C# public class Comodo { private string nome; private double area; public string GetNome() { return nome; } public double GetArea() { return area; } public Comodo(string nome, double area) { this.nome = nome; this.area = area; } } public class Casa { private string endereco; private List&lt;Comodo&gt; comodos; // composição public Casa(string endereco) { this.endereco = endereco; comodos = new List&lt;Comodo&gt;(); } public void AdicionarComodo(string nome, double area) { if (area &lt;= 0) { Console.WriteLine(\"Área inválida.\"); return; } Comodo novo = new Comodo(nome, area); // a casa cria o cômodo comodos.Add(novo); } public double CalcularAreaTotal() { double total = 0; foreach (Comodo c in comodos) { total = total + c.GetArea(); } return total; } } Casa casa = new Casa(\"Rua das Flores, 10\"); casa.AdicionarComodo(\"Sala\", 20.5); casa.AdicionarComodo(\"Quarto\", 12); Console.WriteLine($\"Área total: {casa.CalcularAreaTotal():F1} m²\"); // 32,5 Quem está fora informa só os dados ( nome , area ); o objeto Comodo nunca sai da casa."
+  },
+  {
+    "id": "a8-ex-06",
+    "aula": "a8",
+    "titulo": "O vazamento da lista",
+    "texto": "Aula 8 · Exercícios · 6 de 14 Exercício 6 — O vazamento da lista intermediário Um colega adicionou este método ao Pedido : C# public List&lt;ItemPedido&gt; GetItens() { return itens; } (a) Mostre duas linhas de código, fora do Pedido , que quebram as regras da composição usando esse método. (b) O colega precisava listar os itens em outra tela. Proponha uma alternativa que não entregue a lista interna. Seu rascunho (fica salvo só neste navegador) Mostrar resposta Resposta (a) C# pedido.GetItens().Clear(); // apaga os itens sem o pedido validar nada outroPedido.GetItens().Add(pedido.GetItens()[0]); // o mesmo item em dois pedidos (b) Algumas opções, da mais simples para a mais flexível: Um método no próprio pedido que faz o trabalho: ExibirResumo() ou ListarItens() . Métodos de consulta pontuais: GetQuantidadeDeItens() e GetDescricaoDoItem(int indice) . Devolver uma cópia da lista: alterar a cópia não altera o pedido. C# public List&lt;ItemPedido&gt; GetCopiaDosItens() { List&lt;ItemPedido&gt; copia = new List&lt;ItemPedido&gt;(); foreach (ItemPedido item in itens) { copia.Add(item); } return copia; } A cópia protege a lista (ninguém adiciona ou remove itens do pedido), mas os objetos ItemPedido ainda são os mesmos. Por isso ItemPedido não deve ter métodos públicos que deixem o pedido inconsistente."
+  },
+  {
+    "id": "a8-ex-07",
+    "aula": "a8",
+    "titulo": "Multiplicidade em código",
+    "texto": "Aula 8 · Exercícios · 7 de 14 Exercício 7 — Multiplicidade em código intermediário Traduza para campos C# (só os campos e o construtor) as multiplicidades abaixo. Indique, para cada uma, se o campo pode ser null , se é uma lista e o que o construtor faz. Aluno → Curso : 1 Aluno → Orientador : 0..1 Aluno → Disciplina : 0..* Turma → Professor : 1..* Seu rascunho (fica salvo só neste navegador) Mostrar resposta Resposta C# public class Aluno { private Curso curso; // 1: obrigatório, vem no construtor private Orientador orientador; // 0..1: pode ficar null private List&lt;Disciplina&gt; disciplinas; // 0..*: lista que começa vazia public Aluno(Curso curso) { this.curso = curso; orientador = null; disciplinas = new List&lt;Disciplina&gt;(); } public void SetOrientador(Orientador o) { orientador = o; } } public class Turma { private List&lt;Professor&gt; professores; // 1..*: nunca vazia public Turma(Professor responsavel) // exige pelo menos um { professores = new List&lt;Professor&gt;(); professores.Add(responsavel); } public void RemoverProfessor(Professor p) { if (professores.Count == 1) { Console.WriteLine(\"A turma precisa de pelo menos um professor.\"); return; } professores.Remove(p); } }"
+  },
+  {
+    "id": "a8-ex-08",
+    "aula": "a8",
+    "titulo": "Navegabilidade nos dois sentidos",
+    "texto": "Aula 8 · Exercícios · 8 de 14 Exercício 8 — Navegabilidade nos dois sentidos intermediário A loja quer saber todos os pedidos de um cliente. Adicione a Cliente uma lista de pedidos e faça o vínculo nos dois sentidos sem depender de quem cria o pedido lembrar de chamar dois métodos . Seu rascunho (fica salvo só neste navegador) Mostrar resposta Resposta A ideia é que o construtor do pedido avise o cliente. Assim é impossível criar um pedido sem que o cliente fique sabendo. C# public class Cliente { private string nome; private List&lt;Pedido&gt; pedidos = new List&lt;Pedido&gt;(); public void RegistrarPedido(Pedido pedido) { if (pedido != null &amp;&amp; pedido.GetCliente() == this) { pedidos.Add(pedido); } } public int GetQuantidadeDePedidos() { return pedidos.Count; } ... } public class Pedido { private Cliente cliente; ... public Pedido(int numero, Cliente cliente, IFrete frete) { this.numero = numero; this.cliente = cliente; itens = new List&lt;ItemPedido&gt;(); SetFrete(frete); cliente.RegistrarPedido(this); // o pedido se apresenta ao cliente } } O teste pedido.GetCliente() == this impede registrar no cliente um pedido que pertence a outra pessoa."
+  },
+  {
+    "id": "a8-ex-09",
+    "aula": "a8",
+    "titulo": "Personagem e arma: composição em vez de herança",
+    "texto": "Aula 8 · Exercícios · 9 de 14 Exercício 9 — Personagem e arma: composição em vez de herança intermediário Num jogo, um colega criou GuerreiroComEspada : Personagem e GuerreiroComArco : Personagem . Agora o personagem precisa trocar de arma durante a partida. Refaça o projeto com uma interface IArma ( int CalcularDano() , string GetNome() ), as classes Espada (dano 10) e Arco (dano 7) e um Personagem com Atacar() e TrocarArma(IArma nova) . Seu rascunho (fica salvo só neste navegador) Mostrar resposta Resposta C# public interface IArma { int CalcularDano(); string GetNome(); } public class Espada : IArma { public int CalcularDano() { return 10; } public string GetNome() { return \"Espada\"; } } public class Arco : IArma { public int CalcularDano() { return 7; } public string GetNome() { return \"Arco\"; } } public class Personagem { private string nome; private IArma arma; // tem uma arma public Personagem(string nome, IArma arma) { this.nome = nome; this.arma = arma; } public void TrocarArma(IArma nova) { if (nova != null) { arma = nova; } } public void Atacar() { Console.WriteLine($\"{nome} ataca com {arma.GetNome()}: {arma.CalcularDano()} de dano.\"); } } Personagem heroi = new Personagem(\"Heroi\", new Espada()); heroi.Atacar(); // Heroi ataca com Espada: 10 de dano. heroi.TrocarArma(new Arco()); heroi.Atacar(); // Heroi ataca com Arco: 7 de dano. Uma arma nova (ex.: Machado ) é só mais uma classe que implementa IArma ; Personagem não muda."
+  },
+  {
+    "id": "a8-ex-10",
+    "aula": "a8",
+    "titulo": "Quantas classes?",
+    "texto": "Aula 8 · Exercícios · 10 de 14 Exercício 10 — Quantas classes? intermediário A loja tem 3 fretes (Normal, Expresso, Retirada) e 2 embalagens (Simples, Presente). (a) Quantas subclasses de Pedido seriam necessárias usando só herança? (b) E com dois campos, IFrete e IEmbalagem ? (c) E se surgirem 3 opções de seguro? Seu rascunho (fica salvo só neste navegador) Mostrar resposta Resposta Só herança Campos com interfaces 3 fretes × 2 embalagens 3 × 2 = 6 subclasses 3 + 2 = 5 classes + 3 seguros 3 × 2 × 3 = 18 subclasses 3 + 2 + 3 = 8 classes Com herança o número multiplica ; com composição, soma . E só com composição dá para trocar a embalagem depois que o pedido foi criado."
+  },
+  {
+    "id": "a8-ex-11",
+    "aula": "a8",
+    "titulo": "Um frete novo",
+    "texto": "Aula 8 · Exercícios · 11 de 14 Exercício 11 — Um frete novo básico Crie FreteAgendado : custa R$ 20,00 mais R$ 2,00 por dia de antecedência (informado no construtor). Mostre como usá-lo no pedido sem alterar Pedido . Seu rascunho (fica salvo só neste navegador) Mostrar resposta Resposta C# public class FreteAgendado : IFrete { private int diasDeAntecedencia; public FreteAgendado(int diasDeAntecedencia) { this.diasDeAntecedencia = diasDeAntecedencia; } public string GetDescricao() { return $\"Agendado ({diasDeAntecedencia} dias)\"; } public decimal Calcular(decimal valorDosItens) { return 20m + 2m * diasDeAntecedencia; } } pedido.SetFrete(new FreteAgendado(5)); // 20 + 2 × 5 = R$ 30,00 Pedido , Checkout e as outras classes de frete continuam iguais."
+  },
+  {
+    "id": "a8-ex-12",
+    "aula": "a8",
+    "titulo": "O que acontece com os objetos?",
+    "texto": "Aula 8 · Exercícios · 12 de 14 Exercício 12 — O que acontece com os objetos? intermediário Considere o trecho abaixo, usando as classes do projeto. Depois da última linha: quantos objetos Pedido , ItemPedido , Produto e Cliente ainda podem ser usados pelo programa? Justifique. C# Cliente ana = new Cliente(\"Ana\", \"ana@email.com\"); Produto caneta = new Produto(\"Caneta\", 3.50m); Pedido pedido = new Pedido(1, ana, new FreteNormal()); pedido.AdicionarItem(caneta, 2); pedido.AdicionarItem(caneta, 1); pedido = new Pedido(2, ana, new FreteExpresso()); Seu rascunho (fica salvo só neste navegador) Mostrar resposta Resposta Pedido: 1 (o número 2). O pedido 1 não tem mais nenhuma variável apontando para ele. ItemPedido: 0. Os dois itens só eram apontados pela lista do pedido 1 (composição). Sem o pedido, ficam inalcançáveis e o coletor de lixo os libera. Produto: 1 ( caneta ): a variável ainda aponta para ele. Cliente: 1 ( ana ): continua existindo e agora está associado ao pedido 2. O FreteNormal do pedido 1 também fica sem referência e é liberado."
+  },
+  {
+    "id": "a8-ex-13",
+    "aula": "a8",
+    "titulo": "Do código para o diagrama",
+    "texto": "Aula 8 · Exercícios · 13 de 14 Exercício 13 — Do código para o diagrama desafio Desenhe (no papel ou descrevendo em texto) o diagrama de classes com o tipo de cada relacionamento e as multiplicidades. C# public class Usuario { private string nome; } public class Livro { private string titulo; } public class Biblioteca { private List&lt;Livro&gt; acervo = new List&lt;Livro&gt;(); private List&lt;Emprestimo&gt; emprestimos = new List&lt;Emprestimo&gt;(); public void AdicionarLivro(Livro livro) { acervo.Add(livro); } public void Emprestar(Usuario usuario, Livro livro) { emprestimos.Add(new Emprestimo(usuario, livro, DateTime.Today)); } } public class Emprestimo { private Usuario usuario; private Livro livro; private DateTime data; public Emprestimo(Usuario usuario, Livro livro, DateTime data) { ... } } Seu rascunho (fica salvo só neste navegador) Mostrar resposta Resposta Biblioteca ◇—— Livro (agregação, 0..* ): o livro é criado fora e entregue em AdicionarLivro . Biblioteca ◆—— Emprestimo (composição, 0..* ): a biblioteca cria o empréstimo dentro de Emprestar e é a única que o guarda. Emprestimo ——&gt; Usuario (associação, 1 ) e Emprestimo ——&gt; Livro (associação, 1 ): referências recebidas prontas. Biblioteca - - -&gt; Usuario (dependência): Usuario só aparece como parâmetro de Emprestar . Do lado de Usuario e Livro , a multiplicidade dos empréstimos é 0..* : um usuário pode ter vários empréstimos, e o mesmo livro aparece em vários empréstimos ao longo do tempo."
+  },
+  {
+    "id": "a8-ex-14",
+    "aula": "a8",
+    "titulo": "Cupom de desconto opcional",
+    "texto": "Aula 8 · Exercícios · 14 de 14 Exercício 14 — Cupom de desconto opcional desafio Adicione ao Pedido um cupom opcional (multiplicidade 0..1 ). Crie a interface ICupom com decimal CalcularDesconto(decimal valorDosItens) e duas implementações: CupomPercentual (ex.: 10%) e CupomValorFixo (ex.: R$ 20,00, sem deixar o total negativo). CalcularTotal deve funcionar com e sem cupom. Seu rascunho (fica salvo só neste navegador) Mostrar resposta Resposta C# public interface ICupom { decimal CalcularDesconto(decimal valorDosItens); } public class CupomPercentual : ICupom { private decimal percentual; public CupomPercentual(decimal percentual) { this.percentual = percentual; } public decimal CalcularDesconto(decimal valorDosItens) { return valorDosItens * percentual / 100m; } } public class CupomValorFixo : ICupom { private decimal valor; public CupomValorFixo(decimal valor) { this.valor = valor; } public decimal CalcularDesconto(decimal valorDosItens) { if (valor &gt; valorDosItens) { return valorDosItens; // nunca desconta mais do que os itens } return valor; } } // Em Pedido: private ICupom cupom = null; // 0..1 public void AplicarCupom(ICupom novo) { cupom = novo; } public void RemoverCupom() { cupom = null; } public decimal CalcularDesconto() { if (cupom == null) { return 0m; } return cupom.CalcularDesconto(CalcularValorDosItens()); } public decimal CalcularTotal() { return CalcularValorDosItens() - CalcularDesconto() + CalcularFrete(); } O null representa o “0” da multiplicidade 0..1 ; por isso todo uso do campo testa cupom == null antes."
+  },
+  {
+    "id": "a9-ex-01",
+    "aula": "a9",
+    "titulo": "Missão 1: Abstração, Classes e Objetos",
+    "texto": "Aula 9 · Oficina PBL · Missão 1 de 10 Missão 1 — Catalogando as Disciplinas de Estudo (Abstração, Classes e Objetos) etapa 1 · base História PBL · Por que precisamos desta classe? Na primeira reunião do Projeto Interdisciplinar, um colega sugeriu guardar o nome da matéria apenas como um texto solto ( string ). O problema apareceu logo em seguida: como saberemos qual é a carga horária semanal recomendada daquela matéria em minutos? Como agruparemos matérias por área (ex.: Computação , Dados , Negócios )? Precisamos aplicar a Abstração (Aulas 2, 3 e 4) para transformar o conceito de uma disciplina em uma Classe coesa. O que você deve implementar (em C# ou JavaScript): Crie a classe Disciplina contendo os atributos: codigo (texto, ex.: \"ADS201\" ), nome (texto), categoria (texto) e cargaHorariaSemanalHoras (inteiro). Crie um construtor que receba esses 4 valores. Se a carga horária informada for menor ou igual a zero, assuma o valor padrão 2 . Implemente o método CalcularCargaEmMinutos() (que devolve cargaHorariaSemanalHoras * 60 ) e o método ExibirResumo() (que devolve uma string formatada como: \"[ADS201] Programação Orientada a Objetos (Computação) — 4h/semana (240 min)\" ). No seu programa principal, instancie pelo menos 3 objetos Disciplina representando matérias reais do seu semestre e imprima o resumo de cada uma. Seu código / rascunho da Missão 1 (salvo automaticamente neste navegador) Mostrar dicas de implementação Dicas &amp; Checklist (Missão 1) Em C#: Use campos privados ( private string codigo; ) com métodos GetNome() , GetCategoria() , etc. Use interpolação $\"[{codigo}] {nome}...\" . Em JavaScript: Use class Disciplina com campos privados #codigo; #nome; e template strings `[${this.#codigo}] ${this.#nome}...` . Checklist antes de ir para a Missão 2: Seus 3 objetos são independentes (mudar um não afeta o outro)? Se passar -4 horas no construtor, ele corrige para 2 horas (120 min)?"
+  },
+  {
+    "id": "a9-ex-02",
+    "aula": "a9",
+    "titulo": "Missão 2: Encapsulamento e Validação",
+    "texto": "Aula 9 · Oficina PBL · Missão 2 de 10 Missão 2 — Blindando a Meta Semanal contra Sabotagens (Encapsulamento) etapa 2 · proteção História PBL · Por que precisamos desta implementação? Quando deixamos os atributos públicos, dois bugs graves surgiram nos testes da plataforma: um discente configurou sua meta semanal para -100 minutos (atingindo 100% da meta sem estudar nada!) e outro fez meta.minutosCumpridos = 99999 direto no código para enganar o painel do responsável. Precisamos aplicar o Encapsulamento (Aula 5): esconder o estado interno e permitir alterações apenas por métodos que validam as regras de negócio! O que você deve implementar (em C# ou JavaScript): Crie a classe MetaEstudo com dois atributos privados : metaMinutosSemana (inteiro) e minutosCumpridos (inteiro, que sempre começa em 0 ). Não crie um método SetMinutosCumpridos livre! A única forma de somar minutos cumpridos deve ser o método RegistrarAvanco(int minutos) , que: Recusa valores menores ou iguais a 0 ; Recusa valores maiores que 480 em uma única sessão (ninguém faz 8h seguidas sem pausa — provável erro de digitação); Se for válido, soma ao minutosCumpridos e retorna true (ou false se recusado). Crie o método RedefinirMeta(int novaMeta) (que será usado pelo Responsável): se novaMeta for menor que 30 , ajuste para 30 ; se for maior que 3000 , ajuste para 3000 . Chame esse método dentro do construtor! Implemente CalcularPercentual() (retorna de 0 a 100.0 , travando em 100.0 mesmo que o aluno estude além da meta) e EstaCumprida() (retorna bool ). Seu código / rascunho da Missão 2 (salvo automaticamente neste navegador) Mostrar dicas de implementação Dicas &amp; Checklist (Missão 2) Dica de Ouro: Chamar RedefinirMeta(metaMinutosSemana) dentro do próprio construtor evita repetir o if/else de validação em dois lugares! Teste de mesa obrigatório: Crie uma new MetaEstudo(100) . Tente chamar RegistrarAvanco(-20) e RegistrarAvanco(900) — o GetMinutosCumpridos() deve continuar 0 ! Depois chame RegistrarAvanco(60) e verifique se CalcularPercentual() devolve 60% ."
+  },
+  {
+    "id": "a9-ex-03",
+    "aula": "a9",
+    "titulo": "Missão 3: Classe Abstrata e Herança",
+    "texto": "Aula 9 · Oficina PBL · Missão 3 de 10 Missão 3 — Os Três Perfis da Plataforma: Administrador, Responsável e Discente (Classe Abstrata e Herança) etapa 3 · hierarquia História PBL · Por que precisamos desta implementação? Nossa plataforma atende três perfis: Administrador , Responsável e Discente . Todos possuem id , nome , email e uma senha secreta para login. Porém, na regra de negócio do projeto, não existe um \"Usuário genérico\" solto no sistema: toda pessoa cadastrada obrigatoriamente é um dos três perfis! Isso pede uma Classe Abstrata ( Usuario ) combinada com Herança (Aulas 6 e 7). O que você deve implementar (em C# ou JavaScript): Crie a classe abstrata Usuario com os campos privados id , nome , email e senha . Crie getters para id , nome e email , mas jamais crie um getter para a senha (dado totalmente privado, Aula 5!). Crie o método concreto Autenticar(string senhaDigitada) que retorna true se a senha bater. Declare dois métodos abstratos : ObterTipoPerfil() e GerarPainelResumo() . Crie as 3 subclasses concretas herdando de Usuario : Administrador : atributo adicional cargo (ex.: \"Coordenação PI\" ); sobrescreve os métodos abstratos. Responsavel : atributo adicional parentesco (ex.: \"Pai\" , \"Mãe\" , \"Tutor\" ); sobrescreve os métodos abstratos. Discente : atributos adicionais ra (texto) e xpTotal (inteiro que começa em 0 ) + método AdicionarXp(int pontos) ; sobrescreve os métodos abstratos mostrando seu RA e seu XP no resumo. Seu código / rascunho da Missão 3 (salvo automaticamente neste navegador) Mostrar dicas de implementação Dicas &amp; Checklist (Missão 3) Em C#: Use public abstract class Usuario , construtor protected Usuario(...) e, nas subclasses, public class Discente : Usuario chamando : base(id, nome, email, senha) e usando public override string GerarPainelResumo() . Em JavaScript: Como o JS não tem a palavra-chave abstract nativa, bloqueie a instanciação direta no construtor de Usuario com: if (new.target === Usuario) throw new Error(\"Classe abstrata!\"); e use extends Usuario + super(id, nome, email, senha) nas filhas!"
+  },
+  {
+    "id": "a9-ex-04",
+    "aula": "a9",
+    "titulo": "Missão 4: Polimorfismo Dinâmico",
+    "texto": "Aula 9 · Oficina PBL · Missão 4 de 10 Missão 4 — Modalidades de Estudo e Cálculo de XP (Polimorfismo Dinâmico) etapa 4 · polimorfismo História PBL · Por que precisamos desta implementação? Na plataforma, o discente pode estudar de diferentes maneiras: fazendo ciclos Pomodoro de foco intenso, resolvendo Listas de Exercícios ou fazendo Leitura e Resumo de capítulos. Cada modalidade tem uma fórmula própria de dar pontos de experiência (XP) e uma mensagem de feedback diferente. Se usarmos vários if (modalidade == ...) , o código ficará engessado. Com Polimorfismo Dinâmico (Sobrescrita) (Aula 6), o próprio objeto sabe calcular seu XP e montar seu feedback! O que você deve implementar (em C# ou JavaScript): Crie a classe abstrata SessaoEstudo contendo uma referência para Disciplina (da Missão 1) e duracaoMinutos (inteiro). Declare os métodos abstratos ObterModalidade() (retorna string) e CalcularXp() (retorna inteiro). Implemente o método virtual GerarFeedback() que retorna por padrão: \"{ObterModalidade()} em {disciplina.GetNome()} ({duracaoMinutos} min) -> +{CalcularXp()} XP\" . Crie 3 subclasses concretas herdando de SessaoEstudo : SessaoPomodoro : guarda ciclosCompletos . Fórmula de XP: duracaoMinutos * 2 + (ciclosCompletos * 15) . Sobrescreve GerarFeedback() acrescentando quantos ciclos foram concluídos. SessaoExercicios : guarda totalQuestoes e acertos . Fórmula de XP: duracaoMinutos + (acertos * 10) . Sobrescreve GerarFeedback() mostrando a porcentagem de acerto! SessaoLeitura : guarda paginasLidas e fezResumo (booleano). Fórmula de XP: duracaoMinutos + (paginasLidas * 3) + (fezResumo ? 25 : 0) . Crie uma coleção polimórfica ( List&lt;SessaoEstudo&gt; em C# ou array em JS), adicione uma sessão de cada tipo e percorra a lista com um único foreach / for..of exibindo o feedback e somando o XP total! Seu código / rascunho da Missão 4 (salvo automaticamente neste navegador) Mostrar dicas de implementação Dicas &amp; Checklist (Missão 4) Reaproveitando a lógica da classe mãe: Ao sobrescrever GerarFeedback() em SessaoPomodoro ou SessaoExercicios , chame base.GerarFeedback() (em C#) ou super.gerarFeedback() (em JS) e apenas concatene o detalhe extra no final! Verificação de Polimorfismo: No seu laço que percorre a lista de sessões, não deve existir nenhum if testando o tipo da sessão — a chamada sessao.CalcularXp() deve despachar automaticamente para a classe certa."
+  },
+  {
+    "id": "a9-ex-05",
+    "aula": "a9",
+    "titulo": "Missão 5: Polimorfismo Estático (Sobrecarga)",
+    "texto": "Aula 9 · Oficina PBL · Missão 5 de 10 Missão 5 — Registro Rápido vs. Registro Detalhado (Polimorfismo Estático / Sobrecarga) etapa 5 · sobrecarga História PBL · Por que precisamos desta implementação? Enquanto o Polimorfismo Dinâmico (Missão 4) acontece entre classes mãe e filhas em tempo de execução, o Polimorfismo Estático (Sobrecarga / Overloading) permite oferecer na mesma classe várias formas convenientes de chamar uma mesma operação! Às vezes o discente já tem um objeto SessaoEstudo pronto; outras vezes ele só quer passar a Disciplina e os minutos em um clique rápido; ou ainda passar a hora de início e de fim. O que você deve implementar na classe Discente : Adicione na classe Discente (da Missão 3) uma lista privada historico para guardar as sessões de estudo realizadas por ele. Implemente o método RegistrarEstudo suportando 3 formas de chamada (Sobrecarga) : Forma 1: RegistrarEstudo(SessaoEstudo sessao) — adiciona a sessão recebida ao histórico do discente e soma sessao.CalcularXp() ao xpTotal do discente. Forma 2 (Atalho Rápido): RegistrarEstudo(Disciplina d, int minutos) — cria internamente uma SessaoPomodoro padrão (calculando ciclos = minutos / 25 , mínimo 1) e chama a Forma 1. Forma 3 (Por Horário): RegistrarEstudo(Disciplina d, int horaInicio, int horaFim, int paginasLidas) — calcula os minutos pelo intervalo (horaFim - horaInicio) * 60 , cria uma SessaoLeitura com resumo e chama a Forma 1. Seu código / rascunho da Missão 5 (salvo automaticamente neste navegador) Mostrar dicas de implementação (C# vs JS) Dicas &amp; Diferença C# × JavaScript (Missão 5) Em C#: Basta declarar os 3 métodos com o mesmo nome public void RegistrarEstudo(...) e assinaturas diferentes! O compilador C# escolhe qual chamar em tempo de compilação (polimorfismo estático real). Atenção em JavaScript: O JS não suporta múltiplos métodos com o mesmo nome na classe (o último sobrescreve os anteriores!). Para implementar o comportamento de sobrecarga em JS, escreva um único método registrarEstudo(arg1, arg2, arg3, arg4) e use if (arg1 instanceof SessaoEstudo) vs if (arg1 instanceof Disciplina &amp;&amp; arg3 === undefined) para tratar os 3 casos!"
+  },
+  {
+    "id": "a9-ex-06",
+    "aula": "a9",
+    "titulo": "Missão 6: Interfaces com Propósito",
+    "texto": "Aula 9 · Oficina PBL · Missão 6 de 10 Missão 6 — Alertas Multicanal e Exportação para a API (Interfaces) etapa 6 · contratos História PBL · Por que precisamos de Interfaces aqui? Duas necessidades surgiram no projeto que não são relações de herança \"É-UM\" entre famílias únicas (Aula 7): Os responsáveis querem receber alertas de estudo por E-mail , WhatsApp ou Notificação no Painel . O sistema de alertas não quer saber como a mensagem viaja, apenas que o objeto cumpre o contrato de enviar alerta! Classes de famílias completamente diferentes (como Discente , SessaoEstudo e MetaEstudo ) precisam ser convertidas para o formato JSON antes de irem para o nosso Backend C#. O que você deve implementar (em C# ou JavaScript): Crie a interface INotificador com os métodos: string ObterCanal() bool EnviarAlerta(string destinatario, string mensagem) Implemente pelo menos duas classes concretas que assinam INotificador : NotificadorEmail e NotificadorWhatsApp (ou NotificadorPainel ). Crie a interface IExportavelJson com o método string ParaJson() . Faça suas classes SessaoEstudo e MetaEstudo implementarem IExportavelJson devolvendo a string JSON correspondente aos seus dados! Seu código / rascunho da Missão 6 (salvo automaticamente neste navegador) Mostrar dicas de implementação Dicas &amp; Checklist (Missão 6) Em C#: Uma classe pode herdar de uma classe base e implementar interfaces ao mesmo tempo: public abstract class SessaoEstudo : IExportavelJson . Em JavaScript: Documente o contrato ou crie uma função validadora verificarNotificador(obj) que checa se typeof obj.enviarAlerta === \"function\" (Duck Typing / contrato em JS), e implemente o método paraJson() usando JSON.stringify({...}) !"
+  },
+  {
+    "id": "a9-ex-07",
+    "aula": "a9",
+    "titulo": "Missão 7: Associação e Agregação",
+    "texto": "Aula 9 · Oficina PBL · Missão 7 de 10 Missão 7 — Conectando Responsáveis a Discentes e Montando Trilhas (Associação e Agregação) etapa 7 · vínculos História PBL · Por que precisamos destes relacionamentos? Até agora nossos objetos viviam isolados. Na vida real (Aula 8), um Responsavel acompanha um ou mais Discente s que já existem no sistema ( Associação ). Além disso, o Administrador monta uma TrilhaEstudo (ex.: \"Trilha 2º Semestre ADS\" ) reunindo várias objetos Disciplina do catálogo; se a trilha for apagada, as disciplinas continuam existindo no catálogo da faculdade ( Agregação ◇── ). O que você deve implementar (em C# ou JavaScript): Associação ( Responsavel ——&gt; Discente ): Dentro da classe Responsavel , adicione uma lista privada de Discente s acompanhados e uma referência/dicionário de MetaEstudo . Crie o método VincularDiscente(Discente d) que recebe um objeto Discente criado fora e o adiciona à lista (sem duplicar). Agregação ( TrilhaEstudo ◇── Disciplina ): Crie a classe TrilhaEstudo com titulo , um Administrador responsável (associação) e uma lista privada de Disciplina s. Crie o método AdicionarDisciplina(Disciplina d) (recebe a disciplina pronta de fora) e o método CalcularCargaHorariaTotal() que soma as horas semanais de todas as disciplinas da trilha. Seu código / rascunho da Missão 7 (salvo automaticamente neste navegador) Mostrar dicas de implementação Dicas &amp; Checklist (Missão 7) Pergunta de verificação (Aula 8): Em TrilhaEstudo , o comando new Disciplina(...) está fora da classe TrilhaEstudo ? Sim! Isso garante que a mesma disciplina poo possa ser adicionada em duas trilhas diferentes (Agregação)."
+  },
+  {
+    "id": "a9-ex-08",
+    "aula": "a9",
+    "titulo": "Missão 8: Composição e Dependência",
+    "texto": "Aula 9 · Oficina PBL · Missão 8 de 10 Missão 8 — Cronograma Pessoal e Serviço de Alertas (Composição e Dependência) etapa 8 · ciclo de vida História PBL · Fechando os 4 relacionamentos da UML! Para completar todos os relacionamentos da Aula 8 no nosso projeto: Cada discente monta seu PlanoEstudo contendo horários planejados ( ItemCronograma : dia da semana + minutos planejados). Um ItemCronograma é criado exclusivamente dentro daquele PlanoEstudo e não faz sentido existir fora dele ( Composição ◆── ). Já o ServicoAlertaResponsavel é um serviço utilitário que apenas avalia um Discente , sua MetaEstudo e dispara um INotificador durante a execução do método, sem guardar nenhum deles em atributos ( Dependência - - -&gt; ). O que você deve implementar (em C# ou JavaScript): Composição ( PlanoEstudo ◆── ItemCronograma ): Crie a classe ItemCronograma ( diaSemana e minutosPlanejados ). Crie a classe PlanoEstudo com uma lista privada de ItemCronograma . O método AdicionarItem(string diaSemana, int minutos) deve receber os dados primitivos e fazer o new ItemCronograma(...) lá dentro , sem nunca devolver a referência da lista para fora! Dependência ( ServicoAlertaResponsavel - - -&gt; Discente, MetaEstudo, INotificador ): Crie a classe ServicoAlertaResponsavel (sem campos de instância). Implemente o método AvaliarDiscente(Discente d, MetaEstudo meta, Responsavel resp, INotificador notificador) que calcula o percentual da meta e chama notificador.EnviarAlerta(resp.GetEmail(), mensagem) parabenizando se atingiu 100% ou informando o percentual atual. Seu código / rascunho da Missão 8 (salvo automaticamente neste navegador) Mostrar dicas de implementação Dicas &amp; Checklist (Missão 8) Por que Composição protege o encapsulamento? Como ninguém fora de PlanoEstudo tem referência para os objetos ItemCronograma , nenhum código externo consegue adulterar um item sem passar pelas regras do PlanoEstudo ! Poder da Dependência + Interface: Repare que em AvaliarDiscente(..., INotificador notificador) você pode passar tanto um new NotificadorEmail() quanto um new NotificadorWhatsApp() sem mudar uma única linha de ServicoAlertaResponsavel !"
+  },
+  {
+    "id": "a9-ex-09",
+    "aula": "a9",
+    "titulo": "Missão 9: Criando a Tela Visual (GUI)",
+    "texto": "Aula 9 · Oficina PBL · Missão 9 de 10 Missão 9 — Construindo a Interface Gráfica da Plataforma (Windows Forms ou Web UI) etapa 9 · interface visual História PBL · Dando vida visual aos nossos Objetos! Suas classes de domínio estão prontas, encapsuladas e polimórficas. Agora precisamos de uma Tela Visual para que o Discente e o Responsável possam interagir com os objetos sem usar o terminal de texto! Lembre-se da seção Telas sem Admin : se escolheu C# , use Windows Forms (ou WPF); se escolheu JavaScript , construa uma página HTML5 + CSS3 + DOM . O que sua tela deve ter e fazer: Cabeçalho de Perfil: Exibir na tela o resultado polimórfico de discente.GerarPainelResumo() (mostrando o XP atual que sobe a cada estudo) e responsavel.GerarPainelResumo() . Formulário de Nova Sessão de Estudo: Um seletor ( ComboBox no WinForms ou &lt;select&gt; no HTML) com as disciplinas instanciadas na Missão 1; Um seletor de modalidade: Pomodoro , Exercicios ou Leitura ; Campos numéricos para a duração (minutos) e o dado extra da modalidade (ciclos, acertos ou páginas); Um botão \"Registrar Estudo\" que instancia a subclasse correta de SessaoEstudo , chama discente.RegistrarEstudo(sessao) e meta.RegistrarAvanco(minutos) . Barra de Progresso e Histórico: Uma barra visual ( ProgressBar no WinForms ou &lt;div&gt; estilizada no HTML) refletindo meta.CalcularPercentual() ; Uma lista na tela mostrando o GerarFeedback() de cada sessão concluída e um botão \"Notificar Responsável\" que dispara o seu INotificador (ex.: exibindo um MessageBox.Show ou alert / toast na tela). Anote a estrutura da sua tela ou cole o código principal dos eventos (Missão 9) Mostrar dicas de controles visuais Dicas para a Interface Gráfica (Missão 9) Separação entre Tela e Domínio (Boa Prática da Aula 4): O botão da tela não deve conter a fórmula do XP dentro do evento de clique! O clique do botão apenas lê os controles da tela, dá um new SessaoPomodoro(...) (ou SessaoExercicios / SessaoLeitura ) e pede para os seus objetos calcularem o XP e o percentual da meta. No Windows Forms (C#): Use progressBar1.Value = (int)meta.CalcularPercentual(); e adicione o feedback no listBoxHistorico.Items.Add(sessao.GerarFeedback()); ."
+  },
+  {
+    "id": "a9-ex-10",
+    "aula": "a9",
+    "titulo": "Missão 10: Mini-Projeto Integrado ao Backend C#",
+    "texto": "Aula 9 · Oficina PBL · Missão 10 de 10 (Entrega do Mini-Projeto) Missão 10 — Mini-Projeto Final: Conectando sua Tela ao Backend C# e MySQL entrega final · full-stack POO História PBL · O Grande Final: Persistência Real no MySQL! Seu sistema orientado a objetos está funcionando na tela, mas se fecharmos a janela agora, os estudos do discente somem da memória RAM. Para transformar seu código em um Mini-Projeto real pronto para inspirar o Projeto Interdisciplinar, vamos conectar sua tela ao BackendEstudoAPI.exe rodando em http://localhost:5080 ! Passo a passo para concluir o Mini-Projeto: Inicie o Backend C#: Vá até a pasta Aula_09_Exercicios_Projeto_PI/Backend/ e execute iniciar_backend.bat (ou BackendEstudoAPI.exe ). Verifique no navegador se http://localhost:5080 está online. Crie a classe ClienteBackendEstudo : Aplicando o conceito de Dependência , implemente os métodos que conversam com a API local: Ao clicar em \"Registrar Estudo\" na sua tela (Missão 9), além de atualizar os objetos em memória, envie um POST para http://localhost:5080/api/sessoes com o JSON da sessão concluída! Adicione um botão \"Carregar Histórico do Servidor / Relatório\" que faz um GET em http://localhost:5080/api/sessoes (ou /api/relatorio/{nomeDiscente} ) e exibe na sua tela os dados gravados no banco de dados! Checklist Final do Mini-Projeto (Autoavaliação da Equipe) Abstração, Classes e Objetos: Classe Disciplina modelada e instanciada. Encapsulamento: MetaEstudo e Usuario com campos privados e validações contra dados inválidos. Classe Abstrata e Herança: Usuario abstrata herdada por Administrador , Responsavel e Discente . Polimorfismo Dinâmico: SessaoEstudo e as 3 modalidades calculando XP e feedback via override . Polimorfismo Estático: Sobrecarga do método RegistrarEstudo implementada em Discente . Interfaces: INotificador e IExportavelJson implementadas e utilizadas. Relacionamentos UML: Associação, Agregação, Composição e Dependência presentes no código. Tela Visual + Backend C#: Interface gráfica enviando POST /api/sessoes para http://localhost:5080 . Cole aqui o código do seu ClienteBackendEstudo ou observações finais do Mini-Projeto Mostrar dica de teste de integração Como validar se gravou no Backend C# / MySQL Depois de clicar no botão Registrar Estudo da sua tela gráfica: Olhe para a janela preta do BackendEstudoAPI.exe : você verá uma linha verde em tempo real como [HH:mm:ss] POST /api/sessoes -&gt; Lucas Silva estudou POO (Pomodoro, 25 min) -&gt; +65 XP ! Abra http://localhost:5080/api/sessoes ou http://localhost:5080/api/relatorio/Lucas%20Silva no navegador para ver o JSON salvo no MySQL / servidor local!"
+  }
+]
